@@ -3867,7 +3867,7 @@ Se aplicó **Git Flow** (`main`, `develop`, `feature/*`) en los repositorios `va
 | **Attendees** | Linares Rodríguez, Franco Orlando / Ayllon Pauccar, Juan David / Taza Curay, Eduardo Miguel / Asmat Alminco, Martin / Meza Tataje, David |
 | **Sprint 3 Review Summary** | Durante el Sprint 3 se completó la API REST en Spring Boot, la persistencia relacional, la documentación OpenAPI/Swagger y la integración de la Web Application con el backend desplegado. |
 | **Sprint 3 Retrospective Summary** | El equipo priorizó cerrar correcciones de diseño y consolidar la versión final sin ampliar innecesariamente el dominio. |
-| **Sprint 4 Goal** | Consolidar la versión final de Hatarium mediante un servicio IoT simulado para monitorear pulso y temperatura, generar alertas y reportes, y aplicar las correcciones de diseño pendientes. |
+| **Sprint 4 Goal** | Consolidar la versión final de Hatarium mediante un servicio IoT simulado para monitorear pulso y temperatura, generar alertas y reportes, y aplicar las correcciones de diseño pendientes, implementando el IoT tanto en el frontend (vistas de monitoreo y reportes) como en el backend (endpoints de telemetría y detección de anomalías). |
 | **Sprint 4 Velocity** | 27 Story Points |
 | **Sum of Story Points** | 27 |
 
@@ -3903,15 +3903,17 @@ El Sprint 4 se enfoca en consolidar la solución. El IoT se presenta como una in
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Se documenta la vista de signos vitales, la anomalía detectada con su notificación y cita automática, los reportes por animal/rango de fechas y las correcciones de diseño. Las evidencias visuales se presentan a continuación.
+Se implementó el servicio IoT en ambas capas: en el **frontend** se desarrollaron las vistas de monitoreo de signos vitales, los reportes de telemetría y las correcciones de diseño; en el **backend** se expusieron los endpoints de ingesta de lecturas, detección de anomalías y generación automática de notificaciones y citas. Las evidencias visuales se presentan a continuación.
 
 * **Monitoreo de signos vitales:**
 
-  <p align="center"><img src="assets/sprint4/img-iot-vitals.png" alt="monitoreo simulado de pulso y temperatura" width="75%"></p>
+  <p align="center"><img src="assets/sprint4/img-iot-vitals-1.png" alt="monitoreo simulado de pulso y temperatura" width="75%"></p>
 
 * **Anomalía, notificación y cita automática:**
 
-  <p align="center"><img src="assets/sprint4/img-iot-anomalia.png" alt="anomalia IoT y notificacion automatica" width="75%"></p>
+  <p align="center"><img src="assets/sprint4/img-iot-anomalia-1.png" alt="anomalia IoT y notificacion automatica" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-iot-anomalia-2.png" alt="cita veterinaria generada automaticamente" width="75%"></p>
 
 * **Reporte por animal y rango de fechas:**
 
@@ -3920,6 +3922,12 @@ Se documenta la vista de signos vitales, la anomalía detectada con su notificac
 * **Correcciones de diseño y usabilidad:**
 
   <p align="center"><img src="assets/sprint4/img-correcciones-ux.png" alt="correcciones de diseño UX" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux-2.png" alt="correcciones de diseño UX" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux-3.png" alt="correccion de diseño UX 3" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux-4.png" alt="correccion de diseño UX 4" width="75%"></p>
 
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
@@ -3933,6 +3941,10 @@ Se documenta la vista de signos vitales, la anomalía detectada con su notificac
 | `POST` | `/api/v1/appointments` | Registro de la cita generada ante una anomalía. |
 
 Swagger: `http://77.113.110.44:8080/swagger-ui/index.html`
+
+<p align="center"><img src="assets/sprint4/img-iot-swagger-1.png" alt="documentacion swagger de endpoints IoT" width="75%"></p>
+
+<p align="center"><img src="assets/sprint4/img-iot-swagger-2.png" alt="documentacion swagger de endpoints IoT 2" width="75%"></p>
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
