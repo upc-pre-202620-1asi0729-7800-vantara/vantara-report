@@ -1,18 +1,22 @@
-![Logo de la upc](assets/imagenes-caratula/logo-upc.png)
+<div align="center">
+
+<img src="assets/imagenes-caratula/logo-upc.png" alt="Logo de la upc" width="200"/>
 
 # Universidad Peruana de Ciencias Aplicadas
 
+# Facultad de Ingeniería
+
 # Ingeniería de Software
 
-### Periodo: UG-2do Semestre 2026 Pregrado
+### Periodo: UG-2do Semestre 2026 Pregrado (ciclo 2026-20)
 
-### Curso: Desarrollo de Aplicaciones Open Source
+### Curso: 1ASI0729 - Desarrollo de Aplicaciones Open Source
 
 ### NRC: 7800
 
 ### Docente: Robles Fernández, Iván
 
-## Informe del Trabajo Final
+## Informe de Trabajo Final
 
 ### Startup: Vantara
 
@@ -20,17 +24,43 @@
 
 ### Integrantes:
 
-| Código     | Apellidos y Nombres                |
-|------------|------------------------------------|
-| U20241B645 | Linares Rodríguez, Franco Orlando   |
-| U20241A860 | Ayllón Pauccar, Juan David          | 
-| u20241D483 | Taza Curay, Eduardo Miguel          | 
-| u202416272 | Asmat Alminco, Martín              | 
-| u202516291 | Meza Tataje, David                 | 
+<table>
+  <thead>
+    <tr>
+      <th align="center">Código</th>
+      <th align="center">Apellidos y Nombres</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">U20241B645</td>
+      <td align="left">Linares Rodríguez, Franco Orlando</td>
+    </tr>
+    <tr>
+      <td align="center">U20241A860</td>
+      <td align="left">Ayllón Pauccar, Juan David</td>
+    </tr>
+    <tr>
+      <td align="center">U20241D483</td>
+      <td align="left">Taza Curay, Eduardo Miguel</td>
+    </tr>
+    <tr>
+      <td align="center">U202416272</td>
+      <td align="left">Asmat Alminco, Martín</td>
+    </tr>
+    <tr>
+      <td align="center">U202516291</td>
+      <td align="left">Meza Tataje, David</td>
+    </tr>
+  </tbody>
+</table>
 
-### Agosto 2026-20
+### Diciembre 2026
 
----
+</div>
+
+<div style="page-break-after: always;"></div>
+
 
 # Registro de Versiones del Informe
 
@@ -41,6 +71,22 @@
 | 0.3 | 31/08/26 | Taza Curay, Eduardo Miguel | Elaboración del Análisis de Competidores, desarrollo de Impact Mapping, Information Architecture (colaborativo), modelado de 2 Bounded Contexts (Componentes y Diagrama de Clases) y Entrevistas. |
 | 0.4 | 01/09/26 | Meza Tataje, David | Redacción de User Stories (colaborativo), desarrollo de Prototyping: Web Application & Landing Page (Wireframes y Mockups), modelado de 2 Bounded Contexts (Componentes y Diagrama de Clases) y Entrevistas. |
 | 0.5 | 02/09/26 | Ayllon Pauccar, Juan David | Desarrollo de Needfinding completo, Information Architecture (colaborativo), elaboración de C4: Context Diagram, modelado de 2 Bounded Contexts (Componentes y Diagrama de Clases) y Entrevistas. |
+| 0.6 | 17/09/26 | Asmat Alminco, Martín Alejandro | Diagramas de clases y de base de datos por bounded context, componentes DDD y Design-Level Event Storming de todos los bounded contexts. |
+| 0.7 | 17/09/26 | Linares Rodríguez, Franco Orlando | Style Guidelines, wireframes, mock-ups, wireflow, user flow y prototipo de la Landing Page y de la Web Application. |
+| 0.8 | 17/09/26 | Ayllon Pauccar, Juan David | Análisis de entrevistas, User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping y Ubiquitous Language. |
+| 0.9 | 17/09/26 | Meza Tataje, David | Capítulo V (Sprint 1, configuración del entorno y despliegue de la Landing) y primera versión del Student Outcome. |
+| 1.0 | 18/09/26 | Ayllon Pauccar, Juan David | Conclusiones y consolidación del informe en la rama develop. |
+| 1.1 | 03/10/26 | Asmat Alminco, Martín Alejandro | Ajustes de la carátula y del Registro de Versiones; eliminación de caracteres no reconocidos. |
+| 1.2 | 06/10/26 | Ayllon Pauccar, Juan David | Corrección de los diagramas C4 Container y Components. |
+| 1.3 | 06/10/26 | Meza Tataje, David | Sección 5.2.2 Sprint 2: documentación, evidencias de ejecución y Team Collaboration Insights. |
+| 1.4 | 12/11/26 | Taza Curay, Eduardo Miguel | Entrevistas de validación del productor ganadero y del veterinario, y evidencias asociadas. |
+| 1.5 | 12/11/26 | Meza Tataje, David | Sección 5.2.3 Sprint 3: backlog, evidencias y assets; actualización de las preguntas de validación. |
+| 1.6 | 15/11/26 | Asmat Alminco, Martín Alejandro | Evaluación según heurísticas (5.3.3) con evidencias y actualización de la descripción de las entrevistas de validación. |
+| 1.7 | 15/11/26 | Meza Tataje, David | Evidencias Swagger de los escenarios A y B del Sprint 3, segunda entrevista a veterinario y enlaces a los videos About the Product y About the Team. |
+| 1.8 | 23/11/26 | Asmat Alminco, Martín Alejandro | Corrección de la carátula, del Registro de Versiones y de la estructura del Student Outcome; eliminación de encabezados duplicados; reestructuración del Lean UX (problem statement, cinco tipos de assumptions y una hypothesis por feature assumption); corrección de los perfiles de integrantes y de las citas de la sección 1.3. |
+| 1.9 | 23/11/26 | Asmat Alminco, Martín Alejandro | Ampliación del Impact Mapping con objetivos SMART y trazabilidad a historias; reordenamiento del Product Backlog por valor de negocio e incorporación de historias de pagos, perfil y notificaciones; alineación de los IDs de los backlogs y escenarios de los Sprints 2 y 3 con el Capítulo III. |
+| 2.0 | 24/11/26 | Equipo Vantara | Incorporación del Sprint 4 con el servicio IoT simulado para monitoreo de pulso y temperatura, gestión de anomalías, reportes de telemetría, correcciones de UX y evidencias de cierre y despliegue final. |
+
 # Project Report Collaboration Insights
 
 - Link del repositorio del informe: [https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-report.git](https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-report.git)
@@ -48,11 +94,33 @@
 - Link del repositorio del BackEnd: [https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-platform.git](https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-platform.git)
 
 
-A lo largo del proyecto, el equipo ha estado comprometido en la creación del informe en diferentes fases. Las tareas principales que se han abarcado
-- La realización de una investigación del negocio y la problemática a resolver, recopilando información relevante de fuentes confiables que nos permitieron comprender mejor el sector y las necesidades de los usuarios.
-- La redacción de los capítulos del informe, incluyendo la descripción de la startup, el perfil de la solución, los segmentos objetivo, los competidores, las entrevistas, el needfinding, la especificación de requerimientos y el diseño del producto.
+El informe se elabora en el repositorio indicado, bajo Git Flow: cada capítulo o sección se redacta en una rama `feature/*` (`feature/caratula`, `feature/capitulo-1` a `feature/capitulo-5`, `feature/conclusiones-referencias`, entre otras), se integra en `develop` mediante *pull request* y, al cierre de cada entrega, `develop` se fusiona en `main`. Las tareas principales abarcadas fueron:
+- La investigación del negocio y de la problemática a resolver, recopilando información de fuentes confiables que permitieron comprender el sector y las necesidades de los usuarios.
+- La redacción de los capítulos del informe: descripción de la startup, perfil de la solución, segmentos objetivo, competidores, entrevistas, needfinding, especificación de requisitos, diseño del producto, implementación, validación y despliegue.
+- La documentación de la evidencia de cada Sprint y de las sesiones de validación con usuarios.
 
-<img src="assets/commits.png" width="100%" alt="commits">
+### Evolución del informe por etapa
+
+| Etapa | Periodo | Trabajo realizado en el informe | Versiones del registro |
+| :--- | :--- | :--- | :---: |
+| 1 | 27/08/26 - 18/09/26 | Estructura del informe, carátula, Capítulos I a V iniciales, diagramas por bounded context, diseño del producto, needfinding, Sprint 1 y conclusiones. | 0.1 - 1.0 |
+| 2 | 29/09/26 - 06/10/26 | Correcciones a la carátula y al registro de versiones, ajustes de los diagramas C4 y documentación del Sprint 2. | 1.1 - 1.3 |
+| 3 | 11/11/26 - 15/11/26 | Entrevistas de validación, Sprint 3, evidencias de servicios, evaluación según heurísticas y enlaces a los videos About the Product y About the Team. | 1.4 - 1.7 |
+| 4 | 23/11/26 | Correcciones de carátula, registro de versiones, Lean UX y perfiles de integrantes, a partir de la auditoría del informe. | 1.8 |
+
+### Participación de los integrantes
+
+Commits no fusionados registrados en la rama `develop` del repositorio del informe (cada integrante puede aparecer con más de un usuario de GitHub):
+
+| Integrante | Commits |
+| :--- | :---: |
+| Asmat Alminco, Martín Alejandro | 22 |
+| Linares Rodríguez, Franco Orlando | 22 |
+| Meza Tataje, David | 21 |
+| Taza Curay, Eduardo Miguel | 17 |
+| Ayllon Pauccar, Juan David | 14 |
+
+<img src="assets/img-commits-report.png" width="100%" alt="commits">
 
 # Contenido
 
@@ -133,20 +201,46 @@ A lo largo del proyecto, el equipo ha estado comprometido en la creación del in
             * [5.2.1.6. Services Documentation Evidence for Sprint Review](#5216-services-documentation-evidence-for-sprint-review)
             * [5.2.1.7. Software Deployment Evidence for Sprint Review](#5217-software-deployment-evidence-for-sprint-review)
             * [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
+        * [5.2.2. Sprint 2](#522-sprint-2)
+            * [5.2.2.1. Sprint Planning 2](#5221-sprint-planning-2)
+            * [5.2.2.2. Aspect Leaders and Collaborators](#5222-aspect-leaders-and-collaborators)
+            * [5.2.2.3. Sprint Backlog 2](#5223-sprint-backlog-2)
+            * [5.2.2.4. Development Evidence for Sprint Review](#5224-development-evidence-for-sprint-review)
+            * [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review)
+            * [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
+            * [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
+            * [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
+        * [5.2.3. Sprint 3](#523-sprint-3)
+            * [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
+            * [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
+            * [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
+            * [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
+            * [5.2.3.5. Testing Suite Evidence for Sprint Review](#5235-testing-suite-evidence-for-sprint-review)
+            * [5.2.3.6. Execution Evidence for Sprint Review](#5236-execution-evidence-for-sprint-review)
+            * [5.2.3.7. Services Documentation Evidence for Sprint Review](#5237-services-documentation-evidence-for-sprint-review)
+            * [5.2.3.8. Software Deployment Evidence for Sprint Review](#5238-software-deployment-evidence-for-sprint-review)
+            * [5.2.3.9. Team Collaboration Insights during Sprint](#5239-team-collaboration-insights-during-sprint)
+        * [5.2.4. Sprint 4](#524-sprint-4)
+            * [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+            * [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+            * [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+            * [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+            * [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+            * [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+            * [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+            * [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
     * [5.3. Validation Interviews](#53-validation-interviews)
         * [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
         * [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
         * [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
     * [5.4. Video About-the-Product](#54-video-about-the-product)
+* [Conclusiones y Recomendaciones](#conclusiones-y-recomendaciones)
+* [Bibliografía](#bibliografía)
+* [Video About-the-Team](#video-about-the-team)
+* [Anexos](#anexos)
 
 
 # Student Outcome
-**Criterio:** La capacidad de adquirir y aplicar nuevos conocimientos según sea
-necesario, utilizando estrategias de aprendizaje apropiadas.
-
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones
-por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET �?"
-EAC - Student Outcome 7.
 
 ## ABET - EAC - Student Outcome 7
 
@@ -156,8 +250,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | **Criterio específico** | **Acciones realizadas** | **Conclusiones** |
 | :--- | :--- | :--- |
-| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.** | **Meza Tataje, David**<br>- **AV1:** Investigé los patrones tácticos de Domain-Driven Design (DDD) y la diagramación UML para la especificación del dominio ganadero.<br><br>**AV2:** Profundicé mis conocimientos en desarrollo frontend mediante la actualización y despliegue de la versión final de la Landing Page de Hatarium, incluyendo la sección About the Product. Fortalecí mis conocimientos en gestión ágil mediante la elaboración del Product Backlog y Sprint 3 del Capítulo V. Asimismo, adquirí conocimientos en desarrollo backend para los módulos de Veterinary and Health.<br><br>**Linares Rodríguez, Franco Orlando**<br>- **AV1:** Investigué técnicas de investigación cualitativa (5W's y 2H's) para estructurar el análisis de antecedentes y la problemática del sector ganadero.<br><br>**AV2:** Profundicé mis conocimientos en investigación y validación de requerimientos mediante el diseño y registro de entrevistas para el Capítulo V. Desarrollé el formulario del curso TRS y actualicé el README. Asimismo, fortalecí mis conocimientos en desarrollo backend mediante la implementación del módulo de Livestock Management.<br><br>**Ayllón Pauccar, Juan David**<br>- **AV1:** Adquirí conocimientos en prototipado de alta fidelidad y sistemas de diseño utilizando Figma.<br><br>**AV2:** Fortalecí mis conocimientos en investigación y documentación mediante el registro de entrevistas para el Capítulo V y el desarrollo del Capítulo 4 del curso TRS. Asimismo, profundicé en el desarrollo backend mediante la implementación de los módulos de Reproduction e IAM.<br><br>**Taza Curay, Eduardo Miguel**<br>- **AV1:** Investigué sobre la metodología Event Storming e Impact Mapping.<br><br>**AV2:** Amplié mis conocimientos en investigación y validación de usuarios mediante el registro de entrevistas para el Capítulo V. Reforcé mis competencias en documentación académica mediante el desarrollo del Capítulo 2 del curso TRS. Asimismo, profundicé en el desarrollo backend mediante la implementación del módulo de Notification.<br><br>**Asmat Alminco, Martín**<br>- **AV1:** Investigué sobre el Modelo C4 para la especificación de la arquitectura de software.<br><br>**AV2:** Fortalecí mis conocimientos en investigación y recopilación de información mediante el registro de entrevistas para el Capítulo V. Asimismo, desarrollé el Capítulo 5 del curso TRS y amplié mis competencias en desarrollo backend mediante la implementación de los módulos de IAM y Reproduction. | **AV1:** El equipo Vantara incorporó un conjunto amplio y diverso de metodologías y herramientas para el desarrollo de la solución SaaS Hatarium.<br><br>**AV2:** El equipo Vantara amplió sus conocimientos técnicos y profesionales durante el desarrollo de la segunda entrega de Hatarium, incorporando nuevas competencias en desarrollo backend, implementación de módulos del sistema, investigación y validación mediante entrevistas, documentación técnica y gestión ágil del proyecto. |
-| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.** | **Meza Tataje, David**<br>- **AV1:** Reconocí que el liderazgo técnico y el modelado táctico bajo DDD exigen una actualización continua para garantizar arquitecturas escalables y mantenibles en proyectos SaaS. Identifiqué que los estándares de diseño y maquetación web evolucionan rápidamente, lo que me motivó a profundizar en guías de estilos CSS y buenas prácticas de desarrollo frontend.<br><br>- **AV2:** Reconocí la importancia de mantenerme actualizado en tecnologías frontend y prácticas de despliegue para garantizar la calidad de la Landing Page de Hatarium. Asimismo, comprendí que la gestión ágil requiere fortalecer continuamente mis conocimientos sobre planificación de sprints y priorización del Product Backlog. También identifiqué la necesidad de seguir aprendiendo sobre desarrollo backend para construir módulos funcionales y escalables.<br><br>**Linares Rodríguez, Franco Orlando**<br>- **AV1:** Comprendí que la definición de propuestas de valor y la estructuración de criterios de aceptación Gherkin requieren un aprendizaje constante para traducir necesidades de negocio en especificaciones técnicas claras. Reconocí que el desarrollo frontend responsivo exige mantenerse al día en estándares de maquetación e inspección web.<br><br>- **AV2:** Comprendí que la investigación continua y la aplicación de técnicas de entrevista son fundamentales para identificar las necesidades de los usuarios y validar los requerimientos de una solución de software. Asimismo, reconocí la importancia de actualizar mis conocimientos en desarrollo backend, documentación técnica y herramientas de gestión para contribuir a una implementación organizada y mantenible del sistema.<br><br>**Ayllón Pauccar, Juan David**<br>- **AV1:** Identifiqué que el diseño de interfaces (UI/UX) para usuarios del sector agropecuario requiere comprender profundamente sus necesidades mediante el estudio constante de metodologías de investigación cualitativa. Valoré la importancia de actualizarme en herramientas de prototipado como Figma para acelerar la validación visual antes del desarrollo.<br><br>- **AV2:** Reconocí que el desarrollo de sistemas basados en una arquitectura organizada exige un aprendizaje permanente sobre patrones de diseño, separación de responsabilidades y desarrollo backend. Comprendí que la implementación de módulos como Reproduction e IAM requiere profundizar continuamente en los conceptos arquitectónicos para garantizar la integración y mantenibilidad de la solución.<br><br>**Taza Curay, Eduardo Miguel**<br>- **AV1:** Reconocí que el modelado del dominio mediante Event Storming y la especificación de requerimientos requieren formación permanente para evitar ambigüedades en la arquitectura del software. Comprendí que la implementación de formularios web con validación en tiempo real demanda la adopción constante de buenas prácticas de usabilidad.<br><br>- **AV2:** Identifiqué que el desarrollo de funcionalidades de notificaciones requiere actualizar constantemente mis conocimientos sobre desarrollo backend y organización de componentes de software. Asimismo, comprendí que la investigación y documentación de entrevistas son procesos que demandan aprendizaje continuo para mejorar la comprensión de los usuarios y la calidad de los requerimientos del proyecto.<br><br>**Asmat Alminco, Martín**<br>- **AV1:** Acepté que las prácticas de integración y despliegue continuo (DevOps) evolucionan rápidamente, exigiendo un estudio ininterrumpido para mantener productos de software listos para producción. Reconocí que el diseño de arquitecturas con el Modelo C4 es un pilar profesional que debo seguir fortaleciendo a lo largo de mi carrera.<br><br>- **AV2:** Reconocí que la implementación de módulos como IAM y Reproduction requiere fortalecer continuamente mis conocimientos sobre arquitectura de software y desarrollo backend. Asimismo, comprendí que la documentación técnica y el registro de entrevistas son actividades que necesitan actualización constante para mantener una adecuada relación entre las necesidades identificadas y las funcionalidades desarrolladas. | **AV1:** El equipo Vantara reconoce de manera colectiva que la construcción de una solución SaaS de calidad como Hatarium exige una actitud de aprendizaje permanente y proactivo. A lo largo de esta entrega, cada integrante identificó de forma autónoma las áreas de conocimiento que debía fortalecer desde el análisis de usuarios e investigación de dominio hasta la especificación de arquitectura y despliegue cloud, demostrando capacidad de adaptación continua frente a los estándares de la industria del software.<br><br>**AV2:** El equipo Vantara reafirmó la importancia del aprendizaje permanente como parte fundamental del desarrollo profesional en ingeniería de software. Durante esta entrega, los integrantes identificaron la necesidad de seguir fortaleciendo sus competencias en desarrollo backend, arquitectura de software, investigación de usuarios, documentación técnica y gestión ágil. La implementación de nuevos módulos y la elaboración de entregables de investigación permitieron reconocer que la actualización constante de conocimientos es indispensable para construir soluciones tecnológicas funcionales, escalables y alineadas con las necesidades de los usuarios.** |<div style="page-break-before: always;"></div>
+| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.** | **Meza Tataje, David**<br>- **AV1:** Investigé los patrones tácticos de Domain-Driven Design (DDD) y la diagramación UML para la especificación del dominio ganadero.<br><br>**AV2:** Profundicé mis conocimientos en desarrollo frontend mediante la actualización y despliegue de la versión final de la Landing Page de Hatarium, incluyendo la sección About the Product. Fortalecí mis conocimientos en gestión ágil mediante la elaboración del Product Backlog y Sprint 3 del Capítulo V. Asimismo, adquirí conocimientos en desarrollo backend para los módulos de Veterinary and Health.<br><br>**TB2:** Profundicé en la integración de servicios IoT simulados para el monitoreo de pulso y temperatura de los bovinos, aplicando detección de anomalías y generación automática de citas veterinarias dentro de Veterinary & Health.<br><br>**Linares Rodríguez, Franco Orlando**<br>- **AV1:** Investigué técnicas de investigación cualitativa (5W's y 2H's) para estructurar el análisis de antecedentes y la problemática del sector ganadero.<br><br>**AV2:** Profundicé mis conocimientos en investigación y validación de requerimientos mediante el diseño y registro de entrevistas para el Capítulo V. Desarrollé el formulario del curso TRS y actualicé el README. Asimismo, fortalecí mis conocimientos en desarrollo backend mediante la implementación del módulo de Livestock Management.<br><br>**TB2:** Adquirí conocimientos en visualización de telemetría y generación de reportes por animal y rango de fechas, integrando datos simulados de sensores en Livestock Management y Reports & Analytics.<br><br>**Ayllón Pauccar, Juan David**<br>- **AV1:** Adquirí conocimientos en prototipado de alta fidelidad y sistemas de diseño utilizando Figma.<br><br>**AV2:** Fortalecí mis conocimientos en investigación y documentación mediante el registro de entrevistas para el Capítulo V y el desarrollo del Capítulo 4 del curso TRS. Asimismo, profundicé en el desarrollo backend mediante la implementación de los módulos de Reproduction e IAM.<br><br>**TB2:** Apliqué correcciones de diseño y usabilidad derivadas de la validación, y validé los flujos integrados del monitoreo IoT en la Web Application.<br><br>**Taza Curay, Eduardo Miguel**<br>- **AV1:** Investigué sobre la metodología Event Storming e Impact Mapping.<br><br>**AV2:** Amplié mis conocimientos en investigación y validación de usuarios mediante el registro de entrevistas para el Capítulo V. Reforcé mis competencias en documentación académica mediante el desarrollo del Capítulo 2 del curso TRS. Asimismo, profundicé en el desarrollo backend mediante la implementación del módulo de Notification.<br><br>**TB2:** Reforcé la automatización de notificaciones ante anomalías de signos vitales y las correcciones de experiencia de usuario del centro de notificaciones.<br><br>**Asmat Alminco, Martín**<br>- **AV1:** Investigué sobre el Modelo C4 para la especificación de la arquitectura de software.<br><br>**AV2:** Fortalecí mis conocimientos en investigación y recopilación de información mediante el registro de entrevistas para el Capítulo V. Asimismo, desarrollé el Capítulo 5 del curso TRS y amplié mis competencias en desarrollo backend mediante la implementación de los módulos de IAM y Reproduction.<br><br>**TB2:** Profundicé en la implementación de endpoints de telemetría simulada, la integración del servicio externo IoT (simulado) y el despliegue final en AWS. | **AV1:** El equipo Vantara incorporó un conjunto amplio y diverso de metodologías y herramientas para el desarrollo de la solución SaaS Hatarium.<br><br>**AV2:** El equipo Vantara amplió sus conocimientos técnicos y profesionales durante el desarrollo de la segunda entrega de Hatarium, incorporando nuevas competencias en desarrollo backend, implementación de módulos del sistema, investigación y validación mediante entrevistas, documentación técnica y gestión ágil del proyecto.<br><br>**TB2:** En la entrega final (TB2), el equipo Vantara consolidó los conocimientos adquiridos en las entregas previas al integrar un servicio IoT simulado para el monitoreo de signos vitales del ganado, la detección de anomalías, la generación automática de notificaciones y citas, y el cierre de las correcciones de diseño, culminando con el despliegue final de la solución. |
+| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.** | **Meza Tataje, David**<br>- **AV1:** Reconocí que el liderazgo técnico y el modelado táctico bajo DDD exigen una actualización continua para garantizar arquitecturas escalables y mantenibles en proyectos SaaS. Identifiqué que los estándares de diseño y maquetación web evolucionan rápidamente, lo que me motivó a profundizar en guías de estilos CSS y buenas prácticas de desarrollo frontend.<br><br>- **AV2:** Reconocí la importancia de mantenerme actualizado en tecnologías frontend y prácticas de despliegue para garantizar la calidad de la Landing Page de Hatarium. Asimismo, comprendí que la gestión ágil requiere fortalecer continuamente mis conocimientos sobre planificación de sprints y priorización del Product Backlog. También identifiqué la necesidad de seguir aprendiendo sobre desarrollo backend para construir módulos funcionales y escalables.<br><br>**TB2:** Reconocí que la integración de dispositivos IoT y la automatización de flujos sanitarios exigen una actualización continua en arquitecturas orientadas a servicios y en buenas prácticas de simulación.<br><br>**Linares Rodríguez, Franco Orlando**<br>- **AV1:** Comprendí que la definición de propuestas de valor y la estructuración de criterios de aceptación Gherkin requieren un aprendizaje constante para traducir necesidades de negocio en especificaciones técnicas claras. Reconocí que el desarrollo frontend responsivo exige mantenerse al día en estándares de maquetación e inspección web.<br><br>- **AV2:** Comprendí que la investigación continua y la aplicación de técnicas de entrevista son fundamentales para identificar las necesidades de los usuarios y validar los requerimientos de una solución de software. Asimismo, reconocí la importancia de actualizar mis conocimientos en desarrollo backend, documentación técnica y herramientas de gestión para contribuir a una implementación organizada y mantenible del sistema.<br><br>**TB2:** Comprendí la importancia de seguir aprendiendo sobre telemetría y analítica de datos para construir reportes útiles a partir de lecturas simuladas de sensores.<br><br>**Ayllón Pauccar, Juan David**<br>- **AV1:** Identifiqué que el diseño de interfaces (UI/UX) para usuarios del sector agropecuario requiere comprender profundamente sus necesidades mediante el estudio constante de metodologías de investigación cualitativa. Valoré la importancia de actualizarme en herramientas de prototipado como Figma para acelerar la validación visual antes del desarrollo.<br><br>- **AV2:** Reconocí que el desarrollo de sistemas basados en una arquitectura organizada exige un aprendizaje permanente sobre patrones de diseño, separación de responsabilidades y desarrollo backend. Comprendí que la implementación de módulos como Reproduction e IAM requiere profundizar continuamente en los conceptos arquitectónicos para garantizar la integración y mantenibilidad de la solución.<br><br>**TB2:** Identifiqué que la validación continua de la experiencia de usuario requiere mantenerme actualizado en criterios de usabilidad y diseño inclusivo.<br><br>**Taza Curay, Eduardo Miguel**<br>- **AV1:** Reconocí que el modelado del dominio mediante Event Storming y la especificación de requerimientos requieren formación permanente para evitar ambigüedades en la arquitectura del software. Comprendí que la implementación de formularios web con validación en tiempo real demanda la adopción constante de buenas prácticas de usabilidad.<br><br>- **AV2:** Identifiqué que el desarrollo de funcionalidades de notificaciones requiere actualizar constantemente mis conocimientos sobre desarrollo backend y organización de componentes de software. Asimismo, comprendí que la investigación y documentación de entrevistas son procesos que demandan aprendizaje continuo para mejorar la comprensión de los usuarios y la calidad de los requerimientos del proyecto.<br><br>**TB2:** Reconocí la necesidad de dominar la orquestación de notificaciones automáticas y su integración con otros módulos para ofrecer alertas oportunas al usuario.<br><br>**Asmat Alminco, Martín**<br>- **AV1:** Acepté que las prácticas de integración y despliegue continuo (DevOps) evolucionan rápidamente, exigiendo un estudio ininterrumpido para mantener productos de software listos para producción. Reconocí que el diseño de arquitecturas con el Modelo C4 es un pilar profesional que debo seguir fortaleciendo a lo largo de mi carrera.<br><br>- **AV2:** Reconocí que la implementación de módulos como IAM y Reproduction requiere fortalecer continuamente mis conocimientos sobre arquitectura de software y desarrollo backend. Asimismo, comprendí que la documentación técnica y el registro de entrevistas son actividades que necesitan actualización constante para mantener una adecuada relación entre las necesidades identificadas y las funcionalidades desarrolladas.<br><br>**TB2:** Comprendí que el despliegue en la nube y la integración de servicios externos demandan un aprendizaje permanente en infraestructura, redes y seguridad. | **AV1:** El equipo Vantara reconoce de manera colectiva que la construcción de una solución SaaS de calidad como Hatarium exige una actitud de aprendizaje permanente y proactivo. A lo largo de esta entrega, cada integrante identificó de forma autónoma las áreas de conocimiento que debía fortalecer desde el análisis de usuarios e investigación de dominio hasta la especificación de arquitectura y despliegue cloud, demostrando capacidad de adaptación continua frente a los estándares de la industria del software.<br><br>**AV2:** El equipo Vantara reafirmó la importancia del aprendizaje permanente como parte fundamental del desarrollo profesional en ingeniería de software. Durante esta entrega, los integrantes identificaron la necesidad de seguir fortaleciendo sus competencias en desarrollo backend, arquitectura de software, investigación de usuarios, documentación técnica y gestión ágil. La implementación de nuevos módulos y la elaboración de entregables de investigación permitieron reconocer que la actualización constante de conocimientos es indispensable para construir soluciones tecnológicas funcionales, escalables y alineadas con las necesidades de los usuarios.<br><br>**TB2:** El equipo Vantara reafirmó que la incorporación de tecnologías emergentes como el IoT y la automatización de flujos sanitarios exige una actualización permanente en integración de servicios, analítica de datos, experiencia de usuario y despliegue en la nube, consolidando una cultura de aprendizaje continuo a lo largo del proyecto. |<div style="page-break-before: always;"></div>
 
 # Capítulo I: Introducción
 
@@ -179,17 +273,16 @@ eficiente, trazable y sostenible.
 ### 1.1.2. Perfiles de integrantes del equipo
 |                                                                                     |Integrantes del equipo|Código de estudiante| Carrera | Conocimientos/Habilidades                                                                                                                                                                                                                                                      |
 |-------------------------------------------------------------------------------------| --- | --- | --- |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="assets/img_franco.jpg"> | Franco Orlando Linares Rodríguez | U20241B645 | Ingeniería de Software |Soy Franco Linares, estudiante de Ingeniería de Software en el 5 ciclo. Desde el primer momento que elegí mi carrera sabía que había tomado una buena decisión. En los últimos 3 años he aprendido lo apasionado que soy con la programación, específicamente con el lenguaje programación C++ donde he desarrollado mis habilidades durante la carrera. También cuento con conocimientos en básicos en HTML5, CCS3 y JavaScript, además de conocimientos en lenguajes de consulta de bases de datos como SQL. Me considero respetuoso, solidario, trabajador y bueno trabajando en equipo.|
-| <img src="assets/img_juan.jpg"> | Juan David Ayllón Pauccar | U20241A860 | Ingeniería de Software | Estudiante de 6to ciclo de Ingeniería de Software en la UPC. Cuento con conocimientos técnicos avanzados en desarrollo con C++, SQL, Python Intermedio, HTML, CSS. Me distingo por ser un integrante responsable y con gran capacidad de comunicación, facilitando la coordinación y el flujo de trabajo dentro del equipo. |
-| <img src="assets/img_edu.png"> | Taza Curay, Eduardo Miguel| U20241D483 | Ingeniería de Software |  Soy Eduardo Taza Curay estudiante de Ingeniería de Software, tengo 19 años, los lenguajes que tengo conocimiento son c++, phyton, HTML, CSS, JavaScript y SQL. Me considero una persona colaboradora, empática, responsable y justa. En busca de aprender siempre más y a trabajar en equipo para lograr los objetivos del proyecto. |
-| <img src="assets/martin-foto.jpg"> | Asmat Alminco, Martín Alejandro | U202416272 | Ingeniería de Software | Soy estudiante de sexto ciclo de la carrera de Ingeniería de Software. Cuento con experiencia en lenguajes de programación como Python y C++ para proyectos enfocados en el desarrollo de habilidades computacionales, las cuales apliqué en proyectos académicos enfocados en solucionar un problema a través de procesos de documentación de Ingeniería de software.Dentro del equipo, cumplo el rol de un full stack al realizar actividades de documentación y programación a un nivel medio. Considero que soy una persona responsable y adaptable a distintas situaciones con buen time-management.                                                                                          |
-| <img src="assets/Foto-David.jpg" width="100%" alt="Imagen de David"> | Meza Tataje, David | U202516291 | Ingeniería de Software | Soy David Meza estudiante de Ingeniería de Software, tengo 21 años, con conocimientos en C++, Java y C# a nivel intermedio, además de experiencia básica en el desarrollo de aplicaciones web con HTML, CSS, JavaScript y SQL. Me considero una persona colaboradora y responsable, siempre dispuesto a aprender y a trabajar en equipo para lograr los objetivos del proyecto.                                                                                                                                                                                                                                                                               |
+| <img src="assets/img_franco.jpg" alt="Foto de Franco Linares" width="120"> | Franco Orlando Linares Rodríguez | U20241B645 | Ingeniería de Software |Soy Franco Linares, estudiante de quinto ciclo de Ingeniería de Software. Desde el primer momento que elegí mi carrera sabía que había tomado una buena decisión. En los últimos 3 años he aprendido lo apasionado que soy con la programación, específicamente con el lenguaje programación C++ donde he desarrollado mis habilidades durante la carrera. También cuento con conocimientos básicos en HTML5, CSS3 y JavaScript, además de conocimientos en lenguajes de consulta de bases de datos como SQL. Me considero respetuoso, solidario, trabajador y bueno trabajando en equipo.|
+| <img src="assets/img_juan.jpg" alt="Foto de Juan Ayllón" width="120"> | Juan David Ayllón Pauccar | U20241A860 | Ingeniería de Software | Estudiante de sexto ciclo de Ingeniería de Software en la UPC. Cuento con conocimientos técnicos avanzados en desarrollo con C++, SQL, Python Intermedio, HTML, CSS. Me distingo por ser un integrante responsable y con gran capacidad de comunicación, facilitando la coordinación y el flujo de trabajo dentro del equipo. |
+| <img src="assets/img_edu.png" alt="Foto de Eduardo Taza" width="120"> | Taza Curay, Eduardo Miguel| U20241D483 | Ingeniería de Software |  Soy Eduardo Taza Curay estudiante de Ingeniería de Software, tengo 19 años, los lenguajes que conozco son C++, Python, HTML, CSS, JavaScript y SQL. Me considero una persona colaboradora, empática, responsable y justa. En busca de aprender siempre más y a trabajar en equipo para lograr los objetivos del proyecto. |
+| <img src="assets/martin-foto.jpg" alt="Foto de Martín Asmat" width="120"> | Asmat Alminco, Martín Alejandro | U202416272 | Ingeniería de Software | Soy estudiante de sexto ciclo de la carrera de Ingeniería de Software. Cuento con experiencia en lenguajes de programación como Python y C++ para proyectos enfocados en el desarrollo de habilidades computacionales, las cuales apliqué en proyectos académicos enfocados en solucionar un problema a través de procesos de documentación de Ingeniería de Software. Dentro del equipo, cumplo el rol de un full stack al realizar actividades de documentación y programación a un nivel medio. Considero que soy una persona responsable y adaptable a distintas situaciones con buen time-management.                                                                                          |
+| <img src="assets/Foto-David.jpg" alt="Foto de David Meza" width="120"> | Meza Tataje, David | U202516291 | Ingeniería de Software | Soy David Meza estudiante de Ingeniería de Software, tengo 21 años, con conocimientos en C++, Java y C# a nivel intermedio, además de experiencia básica en el desarrollo de aplicaciones web con HTML, CSS, JavaScript y SQL. Me considero una persona colaboradora y responsable, siempre dispuesto a aprender y a trabajar en equipo para lograr los objetivos del proyecto.                                                                                                                                                                                                                                                                               |
 
 
 ## 1.2. Solution Profile
-### 1.2. Solution Profile
 
-#### 1.2.1. Antecedentes y problemática
+### 1.2.1. Antecedentes y problemática
 
 El sector ganadero peruano representa una actividad económica importante para miles de familias rurales. Según EY Perú (2024), el sector agrario aportó el 3,6 % del PBI nacional en 2023 y empleó aproximadamente al 24 % de la Población Económicamente Activa. Sin embargo, muchos productores ganaderos aún gestionan información mediante registros manuales o herramientas poco centralizadas, dificultando el control de datos relacionados con salud, reproducción, vacunación y producción animal. Esta situación se relaciona con las brechas de digitalización existentes en las zonas rurales de América Latina, señaladas por la CEPAL y FAO (2021).
 
@@ -198,8 +291,6 @@ Ante esta problemática, diferentes investigaciones han demostrado la utilidad d
 Finalmente, el crecimiento de la conectividad rural favorece la implementación de este tipo de soluciones. Según OSIPTEL (2024), el acceso a internet en hogares rurales del Perú aumentó de 41,5 % en 2019 a cerca del 83 % en 2024, generando mejores condiciones para la adopción de herramientas digitales orientadas a productores ganaderos y médicos veterinarios.
 
 Aplicando la técnica de las 5W's y 2H's, se identificaron los siguientes aspectos clave del problema.
-
-### 1.2.1. Antecedentes y problemática
 
 > What(¿Qué?): Los productores ganaderos y médicos veterinarios en el Perú carecen de una plataforma web centralizada e integrada que les permita gestionar, analizar y consultar en tiempo real el historial clínico, reproducción, vacunación y trazabilidad de sus hatos. Esta ausencia de herramientas digitales accesibles provoca un manejo fragmentado de la información, usualmente relegado a cuadernos de notas o archivos dispersos, lo que obstaculiza la toma de decisiones oportunas y estratégicas sobre el rendimiento productivo y la salud animal.
 
@@ -234,51 +325,154 @@ Aplicando la técnica de las 5W's y 2H's, se identificaron los siguientes aspect
 
 **Initial Segment:** Productores ganaderos y médicos veterinarios del Perú, mayores de 18 años, ubicados en zonas rurales o periurbanas, que buscan mejorar la organización y control de sus operaciones con herramientas digitales accesibles desde cualquier navegador.
 
+**Problem Statement (template *Brand new initiative*):**
+
+El estado actual de la gestión tecnológica del sector ganadero peruano se ha centrado principalmente en productores y empresas que llevan sus registros en cuadernos, hojas de cálculo o sistemas no centralizados, y en veterinarios que dependen de fichas físicas y archivos dispersos para dar seguimiento clínico.
+
+Lo que los productos y servicios existentes no logran atender es la ausencia de una plataforma web abierta, accesible desde el navegador y adaptada al contexto peruano, que unifique el inventario del hato, el historial sanitario y la coordinación entre el productor y el médico veterinario.
+
+Nuestro producto, Hatarium, atenderá esta brecha mediante una plataforma web *responsive* y bajo un esquema SaaS de bajo costo, que centraliza la gestión del ganado, optimiza el trabajo del veterinario y ofrece paneles de analítica para la toma de decisiones.
+
+Nuestro foco inicial serán los productores ganaderos y los médicos veterinarios del Perú, mayores de 18 años, en zonas rurales o periurbanas.
+
+Sabremos que tenemos éxito cuando veamos que:
+* al menos el 75 % de los nuevos usuarios crea su cuenta y registra su primer hato o ficha clínica en su primera sesión, sin asistencia técnica;
+* el tiempo promedio de generación de reportes de producción y salud se reduce en un 40 % frente a los métodos manuales;
+* al menos el 60 % de los veterinarios registrados emite diagnósticos o valida historiales sanitarios en la plataforma cada mes;
+* los productores que usan la plataforma reportan una disminución del 25 % en incidencias sanitarias no controladas tras seis meses de uso;
+* menos del 5 % de los usuarios manifiesta inquietudes sobre la privacidad o la pérdida de sus datos.
+
 ---
 
 ### 1.2.2.2. Lean UX Assumptions
-#### User Assumptions:
-1. Los ganaderos, independientemente de su nivel tecnológico, adoptarán una plataforma web si es fácil de usar, intuitiva y les resuelve problemas concretos de su día a día.
 
-2. Los usuarios están dispuestos a incorporar tecnología si perciben beneficios tangibles en ahorro de tiempo, reducción de pérdidas y mejora en la salud de sus animales.
+Las assumptions se organizan en los cinco tipos que define Lean UX. Cada enunciado es una creencia del equipo que se validará con los segmentos objetivo; los identificadores permiten referenciarlas desde las hypotheses (1.2.2.3).
 
-3. Los ganaderos y veterinarios utilizarán la plataforma web si esta es compatible con los dispositivos que poseen actualmente (computadoras, tablets o smartphones) y permite acceder fácilmente a la información almacenada.
+#### Business Assumptions
+Creencias de alto nivel sobre la posición en el mercado, la viabilidad, la monetización y las capacidades del equipo.
 
-4. Los usuarios confiarán en la plataforma si garantiza la privacidad e integridad de su información productiva y veterinaria.
+| ID | Assumption |
+| :--- | :--- |
+| BA1 | No existe en el Perú una plataforma web abierta, accesible y adaptada a ganaderos y veterinarios, por lo que Hatarium ocupa un espacio de mercado sin atender. |
+| BA2 | Un modelo SaaS web de bajo costo, con suscripción, es viable y asequible tanto para productores independientes como para empresas ganaderas. |
+| BA3 | Si atendemos a ganaderos y veterinarios en una misma plataforma, fidelizamos a ambos segmentos a la vez, porque cada uno aporta valor al otro. |
+| BA4 | El aumento de la conectividad rural (cerca del 83 % de hogares con internet, según OSIPTEL, 2024) permite que una solución web llegue a los segmentos objetivo. |
+| BA5 | Una arquitectura orientada al dominio (DDD) y tecnologías Open Source permiten al equipo evolucionar y mantener el producto con los recursos disponibles. |
 
-5. Las funciones más utilizadas deben estar accesibles en pocos clics, ya que los ganaderos priorizan soluciones prácticas y rápidas.
+#### Business Outcome Assumptions
+Cambios medibles que indican que el negocio tiene éxito.
 
-6. Los veterinarios especializados adoptarán la plataforma si les permite hacer seguimiento clínico de sus pacientes de forma remota, registrar tratamientos y coordinar citas de manera organizada.
+| ID | Assumption |
+| :--- | :--- |
+| BO1 | Al menos el 75 % de los nuevos usuarios creará su cuenta y registrará su primer hato o ficha clínica en su primera sesión, sin asistencia técnica. |
+| BO2 | El tiempo promedio de generación de reportes de producción y salud se reducirá en un 40 % frente a los métodos manuales. |
+| BO3 | Al menos el 60 % de los veterinarios registrados emitirá diagnósticos o validará historiales sanitarios en la plataforma cada mes. |
+| BO4 | Los productores que usen la plataforma reportarán una disminución del 25 % en incidencias sanitarias no controladas tras seis meses de uso. |
+| BO5 | Menos del 5 % de los usuarios manifestará inquietudes sobre la privacidad o la pérdida de sus datos en las evaluaciones de usabilidad y encuestas. |
+| BO6 | Hatarium alcanzará al menos 200 usuarios activos (ganaderos y veterinarios) en seis meses. |
+| BO7 | Los productores mejorarán en un 35 % el control sanitario y la gestión de su ganado en seis meses. |
 
-#### Business Assumptions:
-1. Si digitalizamos los registros del ganado en una plataforma web centralizada, los usuarios mejorarán significativamente la organización y trazabilidad de su inventario animal.
+#### User Assumptions
+Perfiles de usuario, segmentos y actores que interactuarán con el sistema.
 
-2. Si proporcionamos herramientas de seguimiento sanitario y registro de controles veterinarios, los ganaderos podrán detectar oportunamente problemas de salud en sus animales y reducir pérdidas económicas asociadas a enfermedades prevenibles.
+| ID | Assumption |
+| :--- | :--- |
+| UA1 | Los productores ganaderos, independientemente de su nivel tecnológico, adoptarán una plataforma web si es fácil de usar, intuitiva y resuelve problemas concretos de su día a día. |
+| UA2 | Los productores llevan hoy sus registros en cuadernos, hojas de cálculo o archivos dispersos, y están dispuestos a migrarlos si el cambio no les exige instalaciones complejas. |
+| UA3 | Los ganaderos y veterinarios usarán la plataforma desde los dispositivos que ya poseen (computadoras, tablets o smartphones) a través de un navegador. |
+| UA4 | Los veterinarios especializados atienden a varios productores y necesitan historiales clínicos portátiles, confiables y organizados. |
+| UA5 | Los usuarios confiarán en la plataforma solo si garantiza la privacidad y la integridad de su información productiva y veterinaria. |
 
-3. Si proporcionamos herramientas de planificación alimentaria, los productores optimizarán el uso de recursos y reducirán desperdicios.
+#### User Outcome and Benefit Assumptions
+Objetivos que los usuarios quieren alcanzar y el valor que obtienen al usar el producto.
 
-4. Si permitimos el seguimiento reproductivo eficiente, los ganaderos incrementarán la productividad de sus hatos.
+| ID | Assumption |
+| :--- | :--- |
+| UB1 | Los usuarios incorporarán tecnología si perciben beneficios tangibles en ahorro de tiempo, reducción de pérdidas y mejora en la salud de sus animales. |
+| UB2 | Los ganaderos quieren tener su inventario centralizado y conocer el estado sanitario de cada animal sin depender de cuadernos que se pierden o se dañan. |
+| UB3 | Los ganaderos priorizan soluciones rápidas, por lo que las funciones más usadas deben estar accesibles en pocos clics. |
+| UB4 | Los veterinarios quieren consultar el historial clínico completo del animal antes de tratarlo y registrar diagnósticos y tratamientos de forma remota y ordenada. |
+| UB5 | Los productores quieren coordinar citas con el veterinario y recibir recordatorios de vacunas y alertas sanitarias a tiempo. |
 
-5. Si desarrollamos una plataforma web accesible desde distintos dispositivos y con una interfaz sencilla, los ganaderos y veterinarios podrán gestionar la información del ganado de manera eficiente, favoreciendo su adopción tecnológica.
+#### Feature Assumptions
+Funcionalidades que el equipo propone desarrollar para satisfacer las necesidades de los usuarios y del negocio.
 
-6. Si aseguramos la privacidad y seguridad de los datos mediante buenas prácticas de desarrollo web, los usuarios confiarán en la plataforma y estarán dispuestos a almacenar información crítica en ella.
-
-7. Si integramos un módulo para veterinarios que les permita gestionar historiales clínicos y coordinar atención, incrementaremos la confianza de los ganaderos en la plataforma y fidelizaremos a ambos segmentos simultáneamente.
+| ID | Assumption |
+| :--- | :--- |
+| FA1 | Si digitalizamos el registro y la administración del ganado y de los lotes en una plataforma web centralizada, los productores mejorarán la organización y la trazabilidad de su inventario animal. |
+| FA2 | Si ofrecemos seguimiento sanitario (historial clínico, vacunas y alertas sanitarias), los ganaderos detectarán a tiempo los problemas de salud y reducirán las pérdidas por enfermedades prevenibles. |
+| FA3 | Si ofrecemos planificación y registro de la alimentación, los productores optimizarán el uso de recursos y reducirán desperdicios. |
+| FA4 | Si ofrecemos seguimiento reproductivo (preñez, parto, secado y destete), los ganaderos incrementarán la productividad de sus hatos. |
+| FA5 | Si integramos un módulo para veterinarios (citas, visitas técnicas, diagnósticos, tratamientos y vacunas), aumentaremos la confianza de los ganaderos y la adopción por parte de los veterinarios. |
+| FA6 | Si ofrecemos paneles y reportes productivos y sanitarios, los productores tomarán decisiones con datos actualizados y reducirán el tiempo que dedican a consolidar información. |
+| FA7 | Si entregamos una plataforma web *responsive*, con navegación clara y una interfaz sencilla, ganaderos y veterinarios podrán gestionar la información desde cualquier dispositivo con poca fricción. |
+| FA8 | Si protegemos los datos con autenticación por roles y buenas prácticas de seguridad web, los usuarios confiarán en la plataforma y almacenarán en ella información crítica. |
 
 ---
 
 ### 1.2.2.3. Lean UX Hypothesis Statements
-1. **Creemos que** los usuarios (ganaderos y veterinarios) valorarán un portal web con navegación clara y diseño *responsive* porque podrán consultar y registrar información en tiempo real desde cualquier dispositivo con navegador. **Sabremos que tuvimos éxito cuando** al menos el 75% de los nuevos usuarios registrados cree su cuenta y registre su primer hato o ficha clínica en su primera sesión sin requerir asistencia técnica.
 
-2. **Creemos que** la implementación de paneles de administración (*dashboards*) para analítica de datos acelerará la gestión administrativa de las empresas y productores ganaderos. **Sabremos que tuvimos éxito cuando** el tiempo promedio invertido en la generación de reportes de producción y salud se reduzca en un 40% en comparación con los métodos manuales.
+Se formula una hypothesis por cada Feature Assumption (FA1 a FA8), con el template de Lean UX:
 
-3. **Creemos que** al ofrecer un módulo web exclusivo para médicos veterinarios, estos adoptarán la plataforma para el seguimiento de sus clientes. **Sabremos que tuvimos éxito cuando** al menos el 60% de los veterinarios registrados emita diagnósticos o valide historiales sanitarios dentro del portal de manera mensual.
+> **Creemos que lograremos** [business outcome] **si** [personas] **alcanzan** [beneficio / user outcome] **con** [feature o solución].
 
-4. **Creemos que** la visibilidad centralizada del historial clínico en la web reducirá las pérdidas por tratamientos tardíos o mal aplicados. **Sabremos que tuvimos éxito cuando** los productores usando la plataforma reporten una disminución del 25% en incidencias sanitarias no controladas tras seis meses de uso.
+Los Business Outcome (BO) corresponden a la sección 1.2.2.2 y definen el criterio de éxito de cada hypothesis. Esta trazabilidad se retoma en las Conclusiones, donde cada hypothesis se contrasta con los resultados de la validación.
 
-5. **Creemos que** la garantía de una plataforma web transparente y segura incentivará la migración de datos desde métodos tradicionales a la nube. **Sabremos que tuvimos éxito cuando** menos del 5% de los usuarios manifieste inquietudes sobre la privacidad o pérdida de sus datos en las evaluaciones de usabilidad y encuestas.
+**H1** (feature assumption FA1; business outcome BO1; user outcome UB2)
 
+> **Creemos que lograremos** que al menos el 75 % de los nuevos usuarios cree su cuenta y registre su primer hato o ficha clínica en su primera sesión, sin asistencia técnica,
+> **si** los productores ganaderos
+> **alcanzan** el beneficio de que tengan su inventario centralizado y conozcan el estado sanitario de cada animal sin depender de cuadernos,
+> **con** un módulo de registro y administración de ganado y lotes.
 
+**H2** (feature assumption FA2; business outcome BO4; user outcome UB5)
+
+> **Creemos que lograremos** que los productores reporten una disminución del 25 % en incidencias sanitarias no controladas tras seis meses de uso,
+> **si** los productores ganaderos
+> **alcanzan** el beneficio de que reciban a tiempo recordatorios de vacunas y alertas sanitarias, y coordinen citas con el veterinario,
+> **con** seguimiento sanitario con historial clínico, vacunas y alertas.
+
+**H3** (feature assumption FA3; business outcome BO7; user outcome UB1)
+
+> **Creemos que lograremos** que los productores mejoren en un 35 % el control sanitario y la gestión de su ganado en seis meses,
+> **si** los productores ganaderos
+> **alcanzan** el beneficio de que ahorren tiempo y reduzcan desperdicios de recursos,
+> **con** planificación y registro de la alimentación del hato.
+
+**H4** (feature assumption FA4; business outcome BO7; user outcome UB1)
+
+> **Creemos que lograremos** que los productores mejoren en un 35 % el control sanitario y la gestión de su ganado en seis meses,
+> **si** los productores ganaderos
+> **alcanzan** el beneficio de que den seguimiento ordenado a su ciclo reproductivo y aumenten la productividad del hato,
+> **con** seguimiento reproductivo con registro de preñez, parto, secado y destete.
+
+**H5** (feature assumption FA5; business outcome BO3; user outcome UB4)
+
+> **Creemos que lograremos** que al menos el 60 % de los veterinarios registrados emita diagnósticos o valide historiales sanitarios en la plataforma cada mes,
+> **si** los médicos veterinarios
+> **alcanzan** el beneficio de que consulten el historial clínico completo antes de tratar al animal y registren diagnósticos y tratamientos de forma remota y ordenada,
+> **con** un módulo veterinario con citas, visitas técnicas, diagnósticos, tratamientos y vacunas.
+
+**H6** (feature assumption FA6; business outcome BO2; user outcome UB1)
+
+> **Creemos que lograremos** que el tiempo de generación de reportes de producción y salud se reduzca en un 40 % frente a los métodos manuales,
+> **si** los productores ganaderos
+> **alcanzan** el beneficio de que decidan con datos actualizados y ahorren el tiempo que hoy dedican a consolidar información,
+> **con** paneles y reportes productivos y sanitarios.
+
+**H7** (feature assumption FA7; business outcome BO6; user outcome UB3)
+
+> **Creemos que lograremos** que Hatarium alcance al menos 200 usuarios activos en seis meses,
+> **si** los productores ganaderos y los médicos veterinarios
+> **alcanzan** el beneficio de que accedan en pocos clics a las funciones que más usan, desde cualquier dispositivo con navegador,
+> **con** una aplicación web *responsive* con navegación clara e interfaz sencilla.
+
+**H8** (feature assumption FA8; business outcome BO5; user outcome UA5)
+
+> **Creemos que lograremos** que menos del 5 % de los usuarios manifieste inquietudes sobre la privacidad o la pérdida de sus datos,
+> **si** los productores ganaderos y los médicos veterinarios
+> **alcanzan** el beneficio de que confíen en que su información productiva y clínica es privada e íntegra,
+> **con** autenticación por roles y buenas prácticas de seguridad web.
 
 ### 1.2.2.4. Lean UX Canvas
 
@@ -303,7 +497,7 @@ Este segmento agrupa a los actores del sector ganadero peruano que se dedican a 
 * Se estima que al menos el 15% de las muertes animales en granjas peruanas se relaciona con la falta de acceso oportuno a atención veterinaria, generando pérdidas equivalentes a aproximadamente el 20% de los ingresos anuales del productor.
 * Alrededor del 60% de las operaciones ganaderas empresariales en el Perú enfrenta deficiencias en el seguimiento constante de estándares de bienestar animal.
 * Cerca del 70% de los establecimientos ganaderos presenta una gestión inadecuada de registros e inventarios físicos, dificultando la trazabilidad y la toma de decisiones oportunas.
-* La expansión sostenida del acceso a internet en zonas rurales del Perú (alcanzando cerca del 83% de hogares según OSIPTEL) habilita el uso de aplicaciones web *responsive* ejecutables desde navegadores en computadoras, tablets y smartphones.
+* La expansión sostenida del acceso a internet en zonas rurales del Perú (alcanzando cerca del 83% de hogares según OSIPTEL, 2024) habilita el uso de aplicaciones web *responsive* ejecutables desde navegadores en computadoras, tablets y smartphones.
 
 ---
 
@@ -886,7 +1080,7 @@ Entrevista 2
 Frente a estas necesidades, considera útil contar con una plataforma web como Vantara que permita centralizar los historiales clínicos, registrar tratamientos y facilitar el seguimiento de los animales. También destaca que una herramienta de este tipo podría mejorar la comunicación con los productores y hacer más eficiente su trabajo veterinario.
 
 
-### Entrevista 3
+Entrevista 3
 
 **Entrevistado:** Carlos Mendoza Ramos
 
@@ -901,8 +1095,6 @@ Frente a estas necesidades, considera útil contar con una plataforma web como V
 **Resumen:** En la entrevista, el médico veterinario Carlos Mendoza Ramos, con 6 años de experiencia en sanidad de ganado bovino, explica que actualmente gestiona las fichas e historiales médicos mediante anotaciones en libretas de papel en el establo, las cuales intenta traspasar a tablas de Excel al llegar a casa. Entre los principales problemas de este proceso manual destaca el deterioro del papel por humedad o barro, la pérdida de detalles clave, la fatiga de consolidar datos en el ordenador y la falta de conectividad móvil en fincas muy alejadas. Asimismo, señala que frecuentemente falta información sobre tratamientos o antibióticos aplicados previamente por los propios ganaderos, fechas exactas entre celos y partos, y la verificación del cumplimiento real de las dosis e indicaciones recetadas. Como datos indispensables previa evaluación considera el número de identificación (arete), la edad, el número de partos, el estado reproductivo actual y los antecedentes de vacunación. Para la comunicación y coordinación utiliza llamadas y WhatsApp, respaldándose en agendas físicas y alarmas en su celular para programar los ciclos sanitarios. Entre las herramientas o módulos indispensables para una plataforma web veterinaria (como Atariun), considera fundamentales una ficha sanitaria integrada con historial clínico y tratamientos, un módulo de control reproductivo para el seguimiento de inseminaciones, palpaciones, gestación y partos, y un calendario específico de fármacos con alertas sanitarias y periodos de retiro de leche. Adicionalmente, prefiere un formulario web rápido para emitir recetas digitales con cronogramas de aplicación y notificaciones automáticas para los productores. Finalmente, resalta como principales beneficios esperados la optimización del tiempo en las consultas de campo, la toma de decisiones clínicas rápidas e informadas, la reducción de errores por interacciones farmacológicas, el fortalecimiento de la trazabilidad sanitaria y la proyección de una imagen más estructurada que genere confianza y profesionalismo en sus clientes.
 
 
-
-### 2.2.3. Análisis de entrevistas
 
 ### 2.2.3. Análisis de entrevistas
 
@@ -1073,8 +1265,6 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
 <div style="page-break-before: always;"></div>
 
 # Capítulo III: Requirements Specification
-
-## 3.1. User Stories
 
 ## 3.1. User Stories
 
@@ -1526,14 +1716,70 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
 
   <tr>
     <td><strong>EP004</strong></td>
-    <td>Gestión de Alimentación y Salud Animal</td>
+    <td>Gestión de Alimentación, Salud Animal e Integración IoT</td>
     <td>Como ganadero, deseo gestionar la alimentación y monitorear la salud de mis animales para mantener un mejor control sanitario y productivo dentro de Hatarium.</td>
     <td></td>
     <td></td>
   </tr>
 
-  <tr>
+<tr>
     <td><strong>US014</strong></td>
+    <td>Monitorear Signos Vitales mediante IoT</td>
+    <td>Como ganadero, quiero visualizar en tiempo real el pulso y la temperatura de mis bovinos mediante una pulsera IoT asignada a cada animal para supervisar su estado de salud.</td>
+    <td>
+      <strong>E01: Visualización de telemetría IoT</strong><br>
+      Dado que el animal cuenta con un dispositivo IoT vinculado.<br>
+      Cuando el ganadero accede a la vista de monitoreo del animal.<br>
+      Entonces el sistema muestra las lecturas de pulso y temperatura disponibles.
+      <p></p>
+      <strong>E02: Sensor sin información</strong><br>
+      Dado que el animal posee un dispositivo vinculado.<br>
+      Cuando no existen lecturas recientes disponibles.<br>
+      Entonces el sistema informa que no existen datos de telemetría para mostrar.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>US015</strong></td>
+    <td>Gestionar Anomalías en Signos Vitales</td>
+    <td>Como ganadero, quiero recibir una notificación cuando el pulso o la temperatura de uno de mis bovinos se encuentre fuera del rango normal, para que el sistema genere automáticamente una cita con el veterinario.</td>
+    <td>
+      <strong>E01: Generación de alerta por anomalía</strong><br>
+      Dado que un sensor IoT registra un valor fuera de los parámetros establecidos.<br>
+      Cuando la plataforma procesa la lectura de telemetría.<br>
+      Entonces el sistema notifica al ganadero y genera automáticamente una cita con el veterinario registrado.
+      <p></p>
+      <strong>E02: Lecturas dentro del rango normal</strong><br>
+      Dado que los sensores transmiten información del animal.<br>
+      Cuando los valores se encuentran dentro de los parámetros definidos.<br>
+      Entonces el sistema no genera una alerta ni una cita automática.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>TS008</strong></td>
+    <td>API REST para Monitoreo IoT y Salud Ganadera</td>
+    <td>Como developer, necesito exponer los endpoints para recibir lecturas simuladas de pulso y temperatura, detectar anomalías y generar notificaciones y citas automáticas para el ganadero.</td>
+    <td>
+      <strong>E01: Ingesta de datos de sensores IoT</strong><br>
+      Dado que un dispositivo collar IoT transmite lecturas de temperatura y pulso.<br>
+      Cuando el endpoint de telemetría procesa el paquete de datos.<br>
+      Entonces valida el identificador del dispositivo y almacena las lecturas asociadas al bovino.
+      <p></p>
+      <strong>E02: Validación de seguridad por JWT y roles</strong><br>
+      Dado que se envía una petición para consultar o registrar telemetría.<br>
+      Cuando la API evalúa el token JWT del usuario.<br>
+      Entonces permite la operación únicamente a usuarios autenticados con permisos sobre el bovino.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+
+
+  <tr>
+    <td><strong>US016</strong></td>
     <td>Registro de Alimentación</td>
     <td>Como ganadero, quiero registrar la alimentación de mis animales para controlar su consumo y mejorar su productividad.</td>
     <td>
@@ -1547,11 +1793,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando existen campos vacíos o datos incorrectos.<br>
       Entonces el sistema muestra un mensaje de validación.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US015</strong></td>
+    <td><strong>US017</strong></td>
     <td>Planificar Alimentación</td>
     <td>Como ganadero, quiero planificar la alimentación de mis animales para organizar anticipadamente las raciones y periodos de alimentación.</td>
     <td>
@@ -1565,11 +1811,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando omite información obligatoria.<br>
       Entonces el sistema solicita completar los datos requeridos.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US016</strong></td>
+    <td><strong>US018</strong></td>
     <td>Consultar Plan Alimentario</td>
     <td>Como ganadero, quiero consultar el plan alimentario de mis animales para conocer las raciones y periodos de alimentación establecidos.</td>
     <td>
@@ -1583,11 +1829,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando el ganadero realiza la consulta.<br>
       Entonces el sistema informa que no existe planificación registrada.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US017</strong></td>
+    <td><strong>US019</strong></td>
     <td>Visualizar Estado Sanitario Actual</td>
     <td>Como ganadero, quiero visualizar el estado sanitario actual de mis animales para supervisar su condición de salud.</td>
     <td>
@@ -1601,11 +1847,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando el ganadero realiza la consulta.<br>
       Entonces el sistema informa que no existen datos disponibles.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US018</strong></td>
+    <td><strong>US020</strong></td>
     <td>Visualizar Vacunas Aplicadas</td>
     <td>Como ganadero, quiero visualizar las vacunas aplicadas a mis animales para verificar los controles preventivos realizados.</td>
     <td>
@@ -1619,11 +1865,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando el ganadero consulta su información preventiva.<br>
       Entonces el sistema informa que no existen vacunas aplicadas registradas.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US019</strong></td>
+    <td><strong>US021</strong></td>
     <td>Consultar Próximas Vacunaciones</td>
     <td>Como ganadero, quiero consultar las próximas vacunaciones de mis animales para anticiparme al cumplimiento del calendario sanitario.</td>
     <td>
@@ -1637,11 +1883,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando el ganadero consulta el calendario sanitario.<br>
       Entonces el sistema informa que no existen vacunaciones pendientes programadas.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US020</strong></td>
+    <td><strong>US022</strong></td>
     <td>Detectar Riesgo Sanitario</td>
     <td>Como ganadero, quiero que el sistema detecte condiciones de riesgo sanitario para identificar oportunamente posibles problemas de salud en mis animales.</td>
     <td>
@@ -1655,11 +1901,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando los datos no cumplen ninguna condición de riesgo.<br>
       Entonces no registra un nuevo evento de riesgo sanitario.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <tr>
-    <td><strong>US021</strong></td>
+    <td><strong>US023</strong></td>
     <td>Detectar Vacunación Pendiente</td>
     <td>Como ganadero, quiero que el sistema identifique vacunaciones pendientes para conocer cuándo un animal requiere una próxima dosis.</td>
     <td>
@@ -1673,7 +1919,61 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando su fecha todavía no corresponde al periodo definido como pendiente.<br>
       Entonces el sistema mantiene el evento como programado.
     </td>
-    <td>EP004 (Gestión de Alimentación y Salud Animal)</td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>US024</strong></td>
+    <td>Programar Cita Veterinaria</td>
+    <td>Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales.</td>
+    <td>
+      <strong>E01: Programación de cita</strong><br>
+      Dado que el ganadero necesita atención veterinaria.<br>
+      Cuando selecciona una fecha disponible y registra la información requerida.<br>
+      Entonces el sistema almacena la cita correctamente.
+      <p></p>
+      <strong>E02: Horario no disponible</strong><br>
+      Dado que el ganadero intenta programar una cita.<br>
+      Cuando selecciona un horario que no se encuentra disponible.<br>
+      Entonces el sistema solicita elegir otra fecha u horario.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>US025</strong></td>
+    <td>Consultar Citas Veterinarias</td>
+    <td>Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales.</td>
+    <td>
+      <strong>E01: Consulta de citas</strong><br>
+      Dado que existen citas veterinarias registradas.<br>
+      Cuando el ganadero accede al módulo de citas.<br>
+      Entonces el sistema muestra las atenciones programadas.
+      <p></p>
+      <strong>E02: Ausencia de citas</strong><br>
+      Dado que el ganadero no posee citas registradas.<br>
+      Cuando consulta el módulo correspondiente.<br>
+      Entonces el sistema informa que no existen citas programadas.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>US026</strong></td>
+    <td>Reprogramar Cita Veterinaria</td>
+    <td>Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada.</td>
+    <td>
+      <strong>E01: Reprogramación exitosa</strong><br>
+      Dado que existe una cita veterinaria programada.<br>
+      Cuando el ganadero selecciona una nueva fecha disponible.<br>
+      Entonces el sistema actualiza la cita correctamente.
+      <p></p>
+      <strong>E02: Nueva fecha no disponible</strong><br>
+      Dado que el ganadero intenta reprogramar una cita.<br>
+      Cuando selecciona un horario no disponible.<br>
+      Entonces el sistema mantiene la programación anterior y solicita seleccionar otra opción.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
   <!-- ======================= EP005 ======================= -->
@@ -1687,7 +1987,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US022</strong></td>
+    <td><strong>US027</strong></td>
     <td>Generar Reporte Productivo</td>
     <td>Como ganadero, quiero generar reportes productivos para obtener información consolidada sobre el rendimiento de mi ganado.</td>
     <td>
@@ -1705,7 +2005,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US023</strong></td>
+    <td><strong>US028</strong></td>
     <td>Visualizar Reporte Productivo</td>
     <td>Como ganadero, quiero visualizar un reporte productivo generado para analizar el rendimiento y estado general de mi ganado.</td>
     <td>
@@ -1723,7 +2023,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US024</strong></td>
+    <td><strong>US029</strong></td>
     <td>Consulta de Historial Sanitario Completo</td>
     <td>Como ganadero, quiero consultar el historial sanitario detallado de mis animales para realizar seguimiento de vacunas, tratamientos anteriores y estado clínico de cada ejemplar.</td>
     <td>
@@ -1741,7 +2041,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US025</strong></td>
+    <td><strong>US030</strong></td>
     <td>Visualizar Estadísticas Sanitarias</td>
     <td>Como ganadero, quiero visualizar estadísticas sanitarias para analizar de manera consolidada la situación de salud de mi ganado.</td>
     <td>
@@ -1759,7 +2059,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US026</strong></td>
+    <td><strong>US031</strong></td>
     <td>Visualizar Alertas Sanitarias</td>
     <td>Como ganadero, quiero visualizar las alertas sanitarias generadas para identificar eventos importantes relacionados con la salud de mis animales.</td>
     <td>
@@ -1787,7 +2087,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>TS008</strong></td>
+    <td><strong>TS009</strong></td>
     <td>Implementación de Endpoints para Alimentación y Control Sanitario</td>
     <td>Como developer, necesito implementar endpoints sanitarios y alimentarios para registrar consumos, consultar el historial clínico y permitir la lectura del calendario de vacunas.</td>
     <td>
@@ -1805,7 +2105,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>TS009</strong></td>
+    <td><strong>TS010</strong></td>
     <td>Implementación de Generación de Reportes y Estadísticas</td>
     <td>Como developer, necesito implementar servicios backend para consolidar reportes productivos y estadísticas sanitarias del ganado.</td>
     <td>
@@ -1822,18 +2122,41 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
     <td>EP006 (APIs y Servicios Backend)</td>
   </tr>
 
+  <tr>
+    <td><strong>TS011</strong></td>
+    <td>Implementación de Endpoints de Notificaciones y Alertas Sanitarias</td>
+    <td>Como developer, necesito implementar los servicios backend de notificaciones para generar, consultar y cerrar las alertas sanitarias y los recordatorios de citas y vacunas.</td>
+    <td>
+      <strong>E01: Consulta de notificaciones</strong><br>
+      Dado que el usuario autenticado posee notificaciones pendientes.<br>
+      Cuando se envía una solicitud <code>GET /api/v1/notifications</code>.<br>
+      Entonces la API responde <code>200 OK</code> con la lista de notificaciones del usuario y su estado (<code>PENDING</code> o <code>COMPLETED</code>).
+      <p></p>
+      <strong>E02: Generación de alerta</strong><br>
+      Dado que se programa una cita o un control sanitario próximo para un animal existente.<br>
+      Cuando el sistema procesa el evento.<br>
+      Entonces crea una notificación en estado <code>PENDING</code> vinculada al animal y responde <code>201 Created</code>.
+      <p></p>
+      <strong>E03: Cierre de alerta</strong><br>
+      Dado que el veterinario completa la cita o aplica la vacuna asociada a una notificación pendiente.<br>
+      Cuando el sistema procesa el evento.<br>
+      Entonces actualiza la notificación a <code>COMPLETED</code> y responde <code>200 OK</code>.
+    </td>
+    <td>EP006 (APIs y Servicios Backend)</td>
+  </tr>
+
   <!-- ======================= EP007 ======================= -->
 
   <tr>
     <td><strong>EP007</strong></td>
-    <td>Atención Veterinaria Especializada e Integración IoT</td>
-    <td>Como Médico Veterinario Especializado, deseo acceder a herramientas avanzadas para registrar visitas técnicas, diagnósticos, tratamientos, vacunaciones y monitorear constantes vitales mediante sensores IoT.</td>
+    <td>Atención Veterinaria Especializada</td>
+    <td>Como Médico Veterinario Especializado, deseo registrar visitas técnicas, diagnósticos, tratamientos y vacunaciones para dar seguimiento clínico a los animales atendidos.</td>
     <td></td>
     <td></td>
   </tr>
 
   <tr>
-    <td><strong>US027</strong></td>
+    <td><strong>US032</strong></td>
     <td>Registrar Visita Técnica</td>
     <td>Como médico veterinario, quiero registrar los detalles de una visita técnica para mantener evidencia de las atenciones realizadas al ganado.</td>
     <td>
@@ -1847,11 +2170,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando omite información obligatoria.<br>
       Entonces el sistema solicita completar los datos requeridos.
     </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
+    <td>EP007 (Atención Veterinaria Especializada)</td>
   </tr>
 
   <tr>
-    <td><strong>US028</strong></td>
+    <td><strong>US033</strong></td>
     <td>Registrar Diagnóstico Clínico</td>
     <td>Como médico veterinario, quiero registrar el diagnóstico clínico de un animal para documentar su condición médica después de una evaluación.</td>
     <td>
@@ -1865,11 +2188,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando omite la descripción o información obligatoria.<br>
       Entonces el sistema bloquea la operación y solicita completar los campos.
     </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
+    <td>EP007 (Atención Veterinaria Especializada)</td>
   </tr>
 
   <tr>
-    <td><strong>US029</strong></td>
+    <td><strong>US034</strong></td>
     <td>Prescribir Tratamiento Médico</td>
     <td>Como médico veterinario, quiero prescribir un tratamiento médico para registrar las indicaciones necesarias para la recuperación del animal.</td>
     <td>
@@ -1883,47 +2206,15 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando omite información obligatoria de la prescripción.<br>
       Entonces el sistema solicita completar los campos requeridos.
     </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
+    <td>EP007 (Atención Veterinaria Especializada)</td>
   </tr>
 
-  <tr>
-    <td><strong>US030</strong></td>
-    <td>Monitorear Telemetría de Sensores IoT</td>
-    <td>Como médico veterinario, quiero monitorear la telemetría obtenida mediante sensores IoT para supervisar las constantes vitales del animal.</td>
-    <td>
-      <strong>E01: Visualización de telemetría IoT</strong><br>
-      Dado que el animal cuenta con un dispositivo IoT vinculado.<br>
-      Cuando el veterinario accede al panel de monitoreo.<br>
-      Entonces el sistema muestra las lecturas disponibles de los sensores.
-      <p></p>
-      <strong>E02: Sensor sin información</strong><br>
-      Dado que el animal posee un dispositivo vinculado.<br>
-      Cuando no existen lecturas recientes disponibles.<br>
-      Entonces el sistema informa que no existen datos de telemetría para mostrar.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
-  </tr>
+  
+
+  
 
   <tr>
-    <td><strong>US031</strong></td>
-    <td>Recibir Alerta por Anomalía en Signos Vitales</td>
-    <td>Como médico veterinario, quiero recibir una alerta cuando los sensores detecten valores anormales para identificar oportunamente posibles riesgos de salud.</td>
-    <td>
-      <strong>E01: Generación de alerta por anomalía</strong><br>
-      Dado que un sensor IoT registra un valor fuera de los parámetros establecidos.<br>
-      Cuando la plataforma procesa la lectura de telemetría.<br>
-      Entonces el sistema genera una alerta en el panel correspondiente.
-      <p></p>
-      <strong>E02: Lecturas dentro del rango normal</strong><br>
-      Dado que los sensores transmiten información del animal.<br>
-      Cuando los valores se encuentran dentro de los parámetros definidos.<br>
-      Entonces el sistema no genera una nueva alerta crítica.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
-  </tr>
-
-  <tr>
-    <td><strong>US032</strong></td>
+    <td><strong>US035</strong></td>
     <td>Registrar Vacuna Aplicada</td>
     <td>Como médico veterinario, quiero registrar una vacuna aplicada a un animal para mantener actualizado su historial preventivo.</td>
     <td>
@@ -1937,80 +2228,16 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
       Cuando omite información obligatoria.<br>
       Entonces el sistema solicita completar los campos requeridos.
     </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
+    <td>EP007 (Atención Veterinaria Especializada)</td>
   </tr>
 
-  <tr>
-    <td><strong>US033</strong></td>
-    <td>Programar Cita Veterinaria</td>
-    <td>Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales.</td>
-    <td>
-      <strong>E01: Programación de cita</strong><br>
-      Dado que el ganadero necesita atención veterinaria.<br>
-      Cuando selecciona una fecha disponible y registra la información requerida.<br>
-      Entonces el sistema almacena la cita correctamente.
-      <p></p>
-      <strong>E02: Horario no disponible</strong><br>
-      Dado que el ganadero intenta programar una cita.<br>
-      Cuando selecciona un horario que no se encuentra disponible.<br>
-      Entonces el sistema solicita elegir otra fecha u horario.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
-  </tr>
+  
 
-  <tr>
-    <td><strong>US034</strong></td>
-    <td>Consultar Citas Veterinarias</td>
-    <td>Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales.</td>
-    <td>
-      <strong>E01: Consulta de citas</strong><br>
-      Dado que existen citas veterinarias registradas.<br>
-      Cuando el ganadero accede al módulo de citas.<br>
-      Entonces el sistema muestra las atenciones programadas.
-      <p></p>
-      <strong>E02: Ausencia de citas</strong><br>
-      Dado que el ganadero no posee citas registradas.<br>
-      Cuando consulta el módulo correspondiente.<br>
-      Entonces el sistema informa que no existen citas programadas.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
-  </tr>
+  
 
-  <tr>
-    <td><strong>US035</strong></td>
-    <td>Reprogramar Cita Veterinaria</td>
-    <td>Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada.</td>
-    <td>
-      <strong>E01: Reprogramación exitosa</strong><br>
-      Dado que existe una cita veterinaria programada.<br>
-      Cuando el ganadero selecciona una nueva fecha disponible.<br>
-      Entonces el sistema actualiza la cita correctamente.
-      <p></p>
-      <strong>E02: Nueva fecha no disponible</strong><br>
-      Dado que el ganadero intenta reprogramar una cita.<br>
-      Cuando selecciona un horario no disponible.<br>
-      Entonces el sistema mantiene la programación anterior y solicita seleccionar otra opción.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
-  </tr>
+  
 
-  <tr>
-    <td><strong>TS010</strong></td>
-    <td>API REST para Gestión Veterinaria y Telemetría IoT</td>
-    <td>Como developer, necesito exponer los endpoints para el registro de visitas médicas, prescripciones y la ingesta de telemetría proveniente de dispositivos IoT.</td>
-    <td>
-      <strong>E01: Ingesta de datos de sensores IoT</strong><br>
-      Dado que un dispositivo collar IoT transmite lecturas de temperatura y pulso.<br>
-      Cuando el endpoint de telemetría procesa el paquete de datos.<br>
-      Entonces valida los identificadores del sensor y almacena las lecturas en la base de datos.
-      <p></p>
-      <strong>E02: Validación de seguridad por JWT y Roles</strong><br>
-      Dado que se envía una petición para prescribir un tratamiento médico.<br>
-      Cuando la API evalúa el token JWT del usuario.<br>
-      Entonces permite la operación únicamente si el rol corresponde a VETERINARIO.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada e Integración IoT)</td>
-  </tr>
+  
 
   <!-- ======================= EP008 ======================= -->
 
@@ -2113,7 +2340,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-  <td><strong>TS011</strong></td>
+  <td><strong>TS012</strong></td>
   <td>Implementación de Registro de Eventos Reproductivos</td>
   <td>Como developer, necesito implementar los servicios backend para registrar eventos reproductivos del ganado, permitiendo almacenar de manera estructurada la información asociada al ciclo reproductivo de cada animal.</td>
   <td>
@@ -2136,7 +2363,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
 </tr>
 
 <tr>
-  <td><strong>TS012</strong></td>
+  <td><strong>TS013</strong></td>
   <td>Implementación de Consulta del Historial Reproductivo</td>
   <td>Como developer, necesito implementar el servicio de consulta del historial reproductivo para recuperar los eventos registrados de cada animal de manera organizada.</td>
   <td>
@@ -2158,22 +2385,171 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   <td>EP008 (Gestión Reproductiva)</td>
 </tr>
 
+
+  <!-- ======================= EP009 ======================= -->
+
+  <tr>
+    <td><strong>EP009</strong></td>
+    <td>Suscripción y Pagos</td>
+    <td>Como ganadero, deseo contratar y administrar mi suscripción a Hatarium y revisar mis pagos para mantener acceso continuo a la plataforma.</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td><strong>US041</strong></td>
+    <td>Contratar Plan de Suscripción</td>
+    <td>Como ganadero, quiero contratar un plan de suscripción para acceder a las funcionalidades de Hatarium según las necesidades de mi hato.</td>
+    <td>
+      <strong>E01: Contratación exitosa</strong><br>
+      Dado que el ganadero visualiza los planes de suscripción disponibles.<br>
+      Cuando selecciona un plan y confirma el pago.<br>
+      Entonces el sistema activa la suscripción y registra el comprobante correspondiente.
+      <p></p>
+      <strong>E02: Pago rechazado</strong><br>
+      Dado que el ganadero intenta contratar un plan.<br>
+      Cuando los datos de pago son inválidos o el pago es rechazado.<br>
+      Entonces el sistema mantiene la suscripción anterior e informa el motivo del rechazo.
+    </td>
+    <td>EP009 (Suscripción y Pagos)</td>
+  </tr>
+
+  <tr>
+    <td><strong>US042</strong></td>
+    <td>Consultar Historial de Pagos</td>
+    <td>Como ganadero, quiero consultar el historial de mis pagos y comprobantes para llevar el control de los gastos de mi suscripción.</td>
+    <td>
+      <strong>E01: Consulta de pagos</strong><br>
+      Dado que el ganadero posee pagos registrados.<br>
+      Cuando accede al historial de pagos.<br>
+      Entonces el sistema muestra los pagos con fecha, monto, plan y estado.
+      <p></p>
+      <strong>E02: Sin pagos registrados</strong><br>
+      Dado que el ganadero no posee pagos registrados.<br>
+      Cuando consulta el historial de pagos.<br>
+      Entonces el sistema informa que no existen pagos registrados.
+    </td>
+    <td>EP009 (Suscripción y Pagos)</td>
+  </tr>
+
+  <tr>
+    <td><strong>TS014</strong></td>
+    <td>Implementación de Endpoints de Suscripciones y Pagos</td>
+    <td>Como developer, necesito implementar los servicios backend para registrar suscripciones, procesar pagos simulados y consultar el historial de comprobantes.</td>
+    <td>
+      <strong>E01: Creación de suscripción</strong><br>
+      Dado que un usuario autenticado envía un plan válido.<br>
+      Cuando se envía una solicitud <code>POST /api/v1/subscriptions</code>.<br>
+      Entonces la API responde <code>201 Created</code> con la suscripción activa.
+      <p></p>
+      <strong>E02: Consulta de pagos</strong><br>
+      Dado que el usuario posee pagos registrados.<br>
+      Cuando se envía una solicitud <code>GET /api/v1/payments</code>.<br>
+      Entonces la API responde <code>200 OK</code> con el historial de pagos y comprobantes del usuario.
+      <p></p>
+      <strong>E03: Plan inválido</strong><br>
+      Dado que la solicitud contiene un plan inexistente o datos incompletos.<br>
+      Cuando la API valida la solicitud.<br>
+      Entonces responde <code>400 Bad Request</code> con el detalle de la validación.
+    </td>
+    <td>EP009 (Suscripción y Pagos)</td>
+  </tr>
+
+  <!-- ======================= EP010 ======================= -->
+
+  <tr>
+    <td><strong>EP010</strong></td>
+    <td>Gestión de Perfil</td>
+    <td>Como usuario de Hatarium, deseo administrar mi perfil y mis preferencias para mantener actualizados mis datos de contacto y la configuración de mi cuenta.</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td><strong>US043</strong></td>
+    <td>Gestionar Perfil de Usuario</td>
+    <td>Como usuario, quiero consultar y actualizar mis datos personales y preferencias para mantener mi información de contacto vigente.</td>
+    <td>
+      <strong>E01: Actualización exitosa</strong><br>
+      Dado que el usuario autenticado se encuentra en la gestión de su perfil.<br>
+      Cuando modifica sus datos y guarda los cambios.<br>
+      Entonces el sistema actualiza la información del perfil y confirma la operación.
+      <p></p>
+      <strong>E02: Datos inválidos</strong><br>
+      Dado que el usuario modifica sus datos de perfil.<br>
+      Cuando ingresa información con formato inválido.<br>
+      Entonces el sistema rechaza los cambios y señala los campos a corregir.
+    </td>
+    <td>EP010 (Gestión de Perfil)</td>
+  </tr>
+
+  <tr>
+    <td><strong>TS015</strong></td>
+    <td>Implementación de Endpoints de Perfiles</td>
+    <td>Como developer, necesito implementar los servicios backend para consultar y actualizar el perfil del ganadero y del veterinario.</td>
+    <td>
+      <strong>E01: Consulta del perfil</strong><br>
+      Dado que un usuario autenticado posee un perfil registrado.<br>
+      Cuando se envía una solicitud <code>GET /api/v1/profiles/{profileId}</code>.<br>
+      Entonces la API responde <code>200 OK</code> con los datos del perfil.
+      <p></p>
+      <strong>E02: Actualización del perfil</strong><br>
+      Dado que un usuario autenticado envía datos válidos.<br>
+      Cuando se envía una solicitud <code>PUT /api/v1/profiles/{profileId}</code>.<br>
+      Entonces la API responde <code>200 OK</code> con el perfil actualizado.
+      <p></p>
+      <strong>E03: Perfil inexistente</strong><br>
+      Dado que el identificador del perfil no existe.<br>
+      Cuando se consulta o actualiza el perfil.<br>
+      Entonces la API responde <code>404 Not Found</code>.
+    </td>
+    <td>EP010 (Gestión de Perfil)</td>
+  </tr>
+
 </table>
 
 ## 3.2. Impact Mapping
 
-A continuación se presentan los dos Impact Maps elaborados para los principales objetivos de negocio de
-Hatarium. Esta técnica permite visualizar la relación entre los goals del negocio, los actores involucrados, los
-impactos esperados en su comportamiento y las funcionalidades del producto necesarias para alcanzarlos. Los
-mapas guiaron la priorización del Product Backlog y aseguraron que cada funcionalidad responda a un objetivo
-de valor concreto.
+A continuación se presentan los dos Impact Maps elaborados en UXPressia para los principales objetivos de negocio de Hatarium. Esta técnica permite visualizar la relación entre los goals del negocio, los actores involucrados, los impactos esperados en su comportamiento, los deliverables del producto y las user stories necesarias para alcanzarlos. Los mapas guiaron la priorización del Product Backlog y aseguraron que cada funcionalidad responda a un objetivo de valor concreto.
+
+Cada mapa se lee de izquierda a derecha en cinco niveles: **Business Goal** (por qué se construye), **Persona** (quién generará el cambio), **Impacts** (cómo debe cambiar su comportamiento), **Deliverables** (qué entrega el equipo) y **User Stories** (cómo se concreta cada entrega en el Product Backlog).
+
+### Business Goals
+
+Los objetivos están redactados con criterio SMART: son específicos, medibles, alcanzables con el alcance del producto, relevantes para la propuesta de valor de Hatarium y tienen un plazo definido.
+
+| Goal | Objetivo de negocio | Específico | Medible | Plazo | Persona (actor) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **BG01** | Mejorar el control sanitario y la gestión del ganado en un 35 % en 6 meses mediante la plataforma web de Hatarium. | Control sanitario y gestión del hato del productor. | Mejora del 35 % en el control sanitario y la gestión del ganado. | 6 meses | Productor ganadero |
+| **BG02** | Lograr la captación e incorporación de al menos 200 usuarios activos (ganaderos y veterinarios) y digitalizar las atenciones técnicas en un periodo de 6 meses. | Adopción de la plataforma y digitalización de la atención veterinaria. | Al menos 200 usuarios activos. | 6 meses | Médico veterinario especializado |
+
+### Impact Map 1: Productor ganadero
+
+El actor es el **productor ganadero**, el segmento representado por la persona Fernando (sección 2.3.1). En el mapa de UXPressia el actor aparece rotulado como «Juan Quispe». Para alcanzar BG01, el mapa propone tres cambios de comportamiento: registrar de forma constante el inventario del hato, consultar rápidamente el historial sanitario y tomar decisiones con datos actualizados.
+
+| Impacto esperado | Deliverable | User Stories |
+| :--- | :--- | :--- |
+| Registrar de forma constante los datos e inventario del ganado en la plataforma web. | Sistema web de registro y administración del ganado. | US008 Registro de Ganado, US011 Actualización de Información del Ganado |
+| Consultar rápidamente el historial sanitario y las indicaciones médicas desde la web. | Módulo de búsqueda y consulta de historial sanitario con orden cronológico. | US019 Visualizar Estado Sanitario Actual, US029 Consulta de Historial Sanitario Completo |
+| Tomar decisiones informadas sobre la producción basadas en datos actualizados. | Dashboard web de analítica y reporte del rendimiento productivo. | US027 Generar Reporte Productivo, US028 Visualizar Reporte Productivo |
 
 #### Impact Map 1
 ![Impact Map 1](assets/Impact-Map-1.png)
 
+### Impact Map 2: Médico veterinario
+
+El actor es el **médico veterinario especializado**, el segmento representado por la persona Silvia (sección 2.3.1). Para alcanzar BG02, el mapa propone que el veterinario registre sus diagnósticos de forma estructurada, prescriba tratamientos vinculados al expediente del animal y consulte el historial clínico antes de intervenir.
+
+| Impacto esperado | Deliverable | User Stories |
+| :--- | :--- | :--- |
+| Registrar diagnósticos clínicos de manera estructurada y accesible desde cualquier navegador. | Módulo web para el registro y consulta de visitas técnicas y diagnósticos clínicos. | US032 Registrar Visita Técnica, US033 Registrar Diagnóstico Clínico |
+| Prescribir tratamientos médicos y recetas digitales vinculadas directamente al expediente del animal. | Módulo de prescripción médica y control de tratamientos. | US034 Prescribir Tratamiento Médico |
+| Consultar el historial clínico completo y los antecedentes sanitarios del animal antes de aplicar un tratamiento. | Ficha clínica digital e historial médico del paciente. | US029 Consulta de Historial Sanitario Completo |
+
 #### Impact Map 2
 ![Impact Map 2](assets/Impact-map-2.png)
 
+> **Nota de trazabilidad:** los identificadores de las user stories que aparecen dentro de las imágenes de UXPressia corresponden a una numeración previa. Las tablas anteriores usan los identificadores vigentes de la sección 3.1 y del Product Backlog (3.3).
 
 ## 3.3. Product Backlog
 
@@ -2181,60 +2557,68 @@ El Product Backlog es un elemento esencial en la gestión ágil de proyectos, ya
 
 Cada ítem del backlog está enfocado en generar valor para el usuario final y facilitar una entrega incremental y efectiva de la solución.
 
-| Orden | User Story ID / Technical Story ID | Título | Story Points |
-| :--- | :--- | :--- | :---: |
-| 1 | US001 | Explorar Landing Page | 2 |
-| 2 | US002 | Visualización de Funcionalidades y Servicios | 2 |
-| 3 | US003 | Consultar Información de Contacto | 1 |
-| 4 | US004 | Enviar Formulario de Contacto | 2 |
-| 5 | US005 | Registro de Usuario | 3 |
-| 6 | US006 | Inicio de Sesión | 3 |
-| 7 | US007 | Cerrar Sesión | 1 |
-| 8 | US008 | Registro de Ganado | 5 |
-| 9 | US009 | Buscar Animal | 2 |
-| 10 | US010 | Consultar Información de un Animal | 2 |
-| 11 | US011 | Actualización de Información del Ganado | 3 |
-| 12 | US012 | Crear Lote de Ganado | 3 |
-| 13 | US013 | Asignar Animal a un Lote | 2 |
-| 14 | US014 | Registro de Alimentación | 3 |
-| 15 | US015 | Planificar Alimentación | 3 |
-| 16 | US016 | Consultar Plan Alimentario | 2 |
-| 17 | US017 | Visualizar Estado Sanitario Actual | 3 |
-| 18 | US018 | Visualizar Vacunas Aplicadas | 2 |
-| 19 | US019 | Consultar Próximas Vacunaciones | 2 |
-| 20 | US020 | Detectar Riesgo Sanitario | 3 |
-| 21 | US021 | Detectar Vacunación Pendiente | 2 |
-| 22 | US022 | Generar Reporte Productivo | 3 |
-| 23 | US023 | Visualizar Reporte Productivo | 2 |
-| 24 | US024 | Consulta de Historial Sanitario Completo | 3 |
-| 25 | US025 | Visualizar Estadísticas Sanitarias | 3 |
-| 26 | US026 | Visualizar Alertas Sanitarias | 2 |
-| 27 | US027 | Registrar Visita Técnica | 3 |
-| 28 | US028 | Registrar Diagnóstico Clínico | 3 |
-| 29 | US029 | Prescribir Tratamiento Médico | 3 |
-| 30 | US030 | Monitorear Telemetría de Sensores IoT | 5 |
-| 31 | US031 | Recibir Alerta por Anomalía en Signos Vitales | 3 |
-| 32 | US032 | Registrar Vacuna Aplicada | 3 |
-| 33 | US033 | Programar Cita Veterinaria | 3 |
-| 34 | US034 | Consultar Citas Veterinarias | 2 |
-| 35 | US035 | Reprogramar Cita Veterinaria | 3 |
-| 36 | US036 | Registrar Preñez | 3 |
-| 37 | US037 | Registrar Parto | 3 |
-| 38 | US038 | Registrar Secado | 2 |
-| 39 | US039 | Registrar Destete | 2 |
-| 40 | US040 | Consultar Historial Reproductivo | 3 |
-| 41 | TS001 | Desarrollo de Landing Page Responsiva | 3 |
-| 42 | TS002 | Desarrollo de Formulario de Contacto | 2 |
-| 43 | TS003 | API de Registro de Usuarios | 5 |
-| 44 | TS004 | Sistema de Autenticación JWT | 5 |
-| 45 | TS005 | Implementación de Endpoint para Registro de Ganado | 5 |
-| 46 | TS006 | Implementación de Endpoints de Consulta y Edición | 5 |
-| 47 | TS007 | Implementación de Gestión de Lotes | 3 |
-| 48 | TS008 | Implementación de Endpoints para Alimentación y Control Sanitario | 5 |
-| 49 | TS009 | Implementación de Generación de Reportes y Estadísticas | 3 |
-| 50 | TS010 | API REST para Gestión Veterinaria y Telemetría IoT | 5 |
-| 51 | TS011 | Implementación de Registro de Eventos Reproductivos | 5 |
-| 52 | TS012 | Implementación de Consulta del Historial Reproductivo | 3 |
+| Orden | User Story ID / Technical Story ID | Título | Descripción | Story Points |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | US001 | Explorar Landing Page | Como visitante, quiero explorar la landing page para conocer las funcionalidades, características y beneficios que ofrece Hatarium. | 2 |
+| 2 | US002 | Visualización de Funcionalidades y Servicios | Como visitante, quiero visualizar las funcionalidades y servicios de Hatarium para comprender cómo la plataforma puede ayudar en la gestión ganadera. | 2 |
+| 3 | US003 | Consultar Información de Contacto | Como visitante, quiero consultar la información de contacto de Hatarium para conocer los medios disponibles para comunicarme con el equipo. | 1 |
+| 4 | US004 | Enviar Formulario de Contacto | Como visitante, quiero enviar una consulta mediante el formulario de contacto para comunicarme con el equipo de Hatarium desde la plataforma. | 2 |
+| 5 | US008 | Registro de Ganado | Como ganadero, quiero registrar nuevos animales para mantener actualizado el inventario de mi ganado. | 5 |
+| 6 | US009 | Buscar Animal | Como ganadero, quiero buscar un animal registrado para localizar rápidamente el ejemplar que deseo consultar. | 2 |
+| 7 | US010 | Consultar Información de un Animal | Como ganadero, quiero consultar la información de un animal para acceder a los datos registrados del ejemplar seleccionado. | 2 |
+| 8 | US011 | Actualización de Información del Ganado | Como ganadero, quiero actualizar la información de mis animales para mantener datos precisos y actualizados dentro del sistema. | 3 |
+| 9 | US012 | Crear Lote de Ganado | Como ganadero, quiero crear lotes de ganado para organizar mis animales de acuerdo con las necesidades de manejo de la explotación. | 3 |
+| 10 | US013 | Asignar Animal a un Lote | Como ganadero, quiero asignar un animal a un lote para mantener organizada la distribución de mi ganado. | 2 |
+| 11 | US016 | Registro de Alimentación | Como ganadero, quiero registrar la alimentación de mis animales para controlar su consumo y mejorar su productividad. | 3 |
+| 12 | US017 | Planificar Alimentación | Como ganadero, quiero planificar la alimentación de mis animales para organizar anticipadamente las raciones y periodos de alimentación. | 3 |
+| 13 | US018 | Consultar Plan Alimentario | Como ganadero, quiero consultar el plan alimentario de mis animales para conocer las raciones y periodos de alimentación establecidos. | 2 |
+| 14 | US019 | Visualizar Estado Sanitario Actual | Como ganadero, quiero visualizar el estado sanitario actual de mis animales para supervisar su condición de salud. | 3 |
+| 15 | US020 | Visualizar Vacunas Aplicadas | Como ganadero, quiero visualizar las vacunas aplicadas a mis animales para verificar los controles preventivos realizados. | 2 |
+| 16 | US021 | Consultar Próximas Vacunaciones | Como ganadero, quiero consultar las próximas vacunaciones de mis animales para anticiparme al cumplimiento del calendario sanitario. | 2 |
+| 17 | US022 | Detectar Riesgo Sanitario | Como ganadero, quiero que el sistema detecte condiciones de riesgo sanitario para identificar oportunamente posibles problemas de salud en mis animales. | 3 |
+| 18 | US023 | Detectar Vacunación Pendiente | Como ganadero, quiero que el sistema identifique vacunaciones pendientes para conocer cuándo un animal requiere una próxima dosis. | 2 |
+| 19 | US024 | Programar Cita Veterinaria | Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales. | 3 |
+| 20 | US025 | Consultar Citas Veterinarias | Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales. | 2 |
+| 21 | US026 | Reprogramar Cita Veterinaria | Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada. | 3 |
+| 22 | US032 | Registrar Visita Técnica | Como médico veterinario, quiero registrar los detalles de una visita técnica para mantener evidencia de las atenciones realizadas al ganado. | 3 |
+| 23 | US033 | Registrar Diagnóstico Clínico | Como médico veterinario, quiero registrar el diagnóstico clínico de un animal para documentar su condición médica después de una evaluación. | 3 |
+| 24 | US034 | Prescribir Tratamiento Médico | Como médico veterinario, quiero prescribir un tratamiento médico para registrar las indicaciones necesarias para la recuperación del animal. | 3 |
+| 25 | US014 | Asignar Dispositivo IoT y Monitorear Signos Vitales | Como ganadero, quiero asignar una pulsera IoT a un bovino para medir su pulso y temperatura, monitorear sus constantes vitales en tiempo real y generar reportes por animal y rango de fechas. | 5 |
+| 26 | US015 | Gestionar Anomalías en Signos Vitales | Como ganadero, quiero que el sistema detecte anomalías en el pulso o la temperatura y genere una notificación, una cita veterinaria y un registro en el historial de salud. | 3 |
+| 27 | US035 | Registrar Vacuna Aplicada | Como médico veterinario, quiero registrar una vacuna aplicada a un animal para mantener actualizado su historial preventivo. | 3 |
+| 28 | US036 | Registrar Preñez | Como ganadero, quiero registrar la preñez de un animal para mantener actualizado su estado reproductivo. | 3 |
+| 29 | US037 | Registrar Parto | Como ganadero, quiero registrar el parto de un animal para mantener actualizado su historial reproductivo. | 3 |
+| 30 | US038 | Registrar Secado | Como ganadero, quiero registrar el secado de un animal para mantener actualizado su seguimiento productivo y reproductivo. | 2 |
+| 31 | US039 | Registrar Destete | Como ganadero, quiero registrar el destete de un animal para mantener actualizado su seguimiento productivo. | 2 |
+| 32 | US040 | Consultar Historial Reproductivo | Como ganadero, quiero consultar el historial reproductivo de un animal para conocer los eventos registrados durante su ciclo reproductivo. | 3 |
+| 33 | US027 | Generar Reporte Productivo | Como ganadero, quiero generar reportes productivos para obtener información consolidada sobre el rendimiento de mi ganado. | 3 |
+| 34 | US028 | Visualizar Reporte Productivo | Como ganadero, quiero visualizar un reporte productivo generado para analizar el rendimiento y estado general de mi ganado. | 2 |
+| 35 | US029 | Consulta de Historial Sanitario Completo | Como ganadero, quiero consultar el historial sanitario detallado de mis animales para realizar seguimiento de vacunas, tratamientos anteriores y estado clínico de cada ejemplar. | 3 |
+| 36 | US030 | Visualizar Estadísticas Sanitarias | Como ganadero, quiero visualizar estadísticas sanitarias para analizar de manera consolidada la situación de salud de mi ganado. | 3 |
+| 37 | US031 | Visualizar Alertas Sanitarias | Como ganadero, quiero visualizar las alertas sanitarias generadas para identificar eventos importantes relacionados con la salud de mis animales. | 2 |
+| 38 | US041 | Contratar Plan de Suscripción | Como ganadero, quiero contratar un plan de suscripción para acceder a las funcionalidades de Hatarium según las necesidades de mi hato. | 3 |
+| 39 | US042 | Consultar Historial de Pagos | Como ganadero, quiero consultar el historial de mis pagos y comprobantes para llevar el control de los gastos de mi suscripción. | 2 |
+| 40 | US043 | Gestionar Perfil de Usuario | Como usuario, quiero consultar y actualizar mis datos personales y preferencias para mantener mi información de contacto vigente. | 3 |
+| 41 | US005 | Registro de Usuario | Como ganadero, quiero crear una cuenta en Hatarium para acceder a las funcionalidades de gestión ganadera. | 3 |
+| 42 | US006 | Inicio de Sesión | Como ganadero, quiero iniciar sesión en la plataforma para acceder a mi información y funcionalidades personalizadas. | 3 |
+| 43 | US007 | Cerrar Sesión | Como ganadero, quiero cerrar sesión de manera segura para proteger la información de mi cuenta. | 1 |
+| 44 | TS001 | Desarrollo de Landing Page Responsiva | Como developer, necesito implementar la landing page responsiva de Hatarium para mostrar información del producto y permitir la navegación entre secciones. | 3 |
+| 45 | TS002 | Desarrollo de Formulario de Contacto | Como developer, necesito implementar el formulario de contacto para permitir que los visitantes envíen consultas al equipo de Hatarium. | 2 |
+| 46 | TS003 | API de Registro de Usuarios | Como developer, necesito implementar el endpoint de registro para permitir la creación segura de cuentas de usuario. | 5 |
+| 47 | TS004 | Sistema de Autenticación JWT | Como developer, necesito implementar autenticación basada en JWT para gestionar sesiones seguras dentro de Hatarium. | 5 |
+| 48 | TS005 | Implementación de Endpoint para Registro de Ganado | Como developer, necesito implementar el endpoint de registro de animales para almacenar la información del ganado dentro de la plataforma. | 5 |
+| 49 | TS006 | Implementación de Endpoints de Consulta y Edición | Como developer, necesito implementar endpoints de consulta y actualización para gestionar la información registrada del ganado. | 5 |
+| 50 | TS007 | Implementación de Gestión de Lotes | Como developer, necesito implementar funcionalidades para la creación y administración de lotes de ganado. | 3 |
+| 51 | TS009 | Implementación de Endpoints para Alimentación y Control Sanitario | Como developer, necesito implementar endpoints sanitarios y alimentarios para registrar consumos, consultar el historial clínico y permitir la lectura del calendario de vacunas. | 5 |
+| 52 | TS010 | Implementación de Generación de Reportes y Estadísticas | Como developer, necesito implementar servicios backend para consolidar reportes productivos y estadísticas sanitarias del ganado. | 3 |
+| 53 | TS008 | API REST para Telemetría IoT y Salud Ganadera | Como developer, necesito exponer endpoints para ingesta simulada, detección de anomalías, reportes y gestión de salud ganadera. | 5 |
+| 54 | TS012 | Implementación de Registro de Eventos Reproductivos | Como developer, necesito implementar los servicios backend para registrar eventos reproductivos del ganado, permitiendo almacenar de manera estructurada la información asociada al ciclo reproductivo de cada animal. | 5 |
+| 55 | TS013 | Implementación de Consulta del Historial Reproductivo | Como developer, necesito implementar el servicio de consulta del historial reproductivo para recuperar los eventos registrados de cada animal de manera organizada. | 3 |
+| 56 | TS011 | Implementación de Endpoints de Notificaciones y Alertas Sanitarias | Como developer, necesito implementar los servicios backend de notificaciones para generar, consultar y cerrar las alertas sanitarias y los recordatorios de citas y vacunas. | 5 |
+| 57 | TS014 | Implementación de Endpoints de Suscripciones y Pagos | Como developer, necesito implementar los servicios backend para registrar suscripciones, procesar pagos simulados y consultar el historial de comprobantes. | 4 |
+| 58 | TS015 | Implementación de Endpoints de Perfiles | Como developer, necesito implementar los servicios backend para consultar y actualizar el perfil del ganadero y del veterinario. | 3 |
+
+El orden del backlog responde al valor de negocio para el ganadero y el veterinario: primero se prioriza la landing y las historias de gestión del hato (ganado, alimentación, salud, atención veterinaria, reproducción y reportes). El registro e inicio de sesión (US005–US007) se ubican a continuación porque su valor es habilitador, y se cubren técnicamente desde el inicio mediante TS003 y TS004. Los Story Points siguen la escala 1, 2, 3, 5 y 8.
 <div style="page-break-before: always;"></div>
 
 # Capítulo IV: Product Design
@@ -2886,19 +3270,19 @@ Para integrar las relaciones consolidadas de todos los Bounded Contexts y compre
 ### 5.1.1. Software Development Environment Configuration
 
 #### Gestión del Proyecto
-Para la coordinación del proyecto y el seguimiento del trabajo colaborativo se utilizaron plataformas de comunicación, almacenamiento y gestión ágil. El código fuente de la Landing Page y del informe se centralizó en una organización de GitHub. Las reuniones virtuales del equipo y coordinaciones diarias se realizaron mediante Discord y WhatsApp, mientras que la planificación y asignación de tareas se gestionó a través de Zoho Sprints.
+Para la coordinación del proyecto y el seguimiento del trabajo colaborativo se utilizaron plataformas de comunicación, almacenamiento y gestión ágil. El código fuente de la Landing Page y del informe se centralizó en una organización de GitHub. Las reuniones virtuales del equipo y coordinaciones diarias se realizaron mediante Discord y WhatsApp, mientras que la planificación y asignación de tareas se gestionó a través de GitHub Projects.
 
 * **Coordinación de código y repositorios:** GitHub
 * **Reuniones virtuales y syncs:** Discord
 * **Comunicación diaria:** WhatsApp
-* **Organización y seguimiento de tareas (Agile):** Zoho Sprints
+* **Organización y seguimiento de tareas (Agile):** GitHub Projects
 
 #### Gestión de Requerimientos
 Durante la fase de análisis y estructuración de requerimientos, se empleó UXPressia para diseñar las User Personas, Mapas de Empatía e Impact Maps. Se utilizó Miro para la construcción de escenarios As-Is / To-Be y los tableros de Event Storming.
 
 * **Diseño UX y Mapas de Impacto:** UXPressia
 * **Event Storming y Escenarios:** Miro
-* **Gestión de User Stories:** Zoho Sprints / GitHub Projects
+* **Gestión de User Stories:** GitHub Projects
 
 #### Diseño de Experiencia e Interfaz del Producto
 Para la concepción visual de la Landing Page y la maquetación preliminar de las interfaces de la plataforma, el equipo empleó Figma. Se elaboraron wireframes y maquetas de alta fidelidad para validar la estructura visual, paleta de colores y la disposición de las secciones informativas antes de su codificación.
@@ -3015,7 +3399,7 @@ En este primer Sprint, el trabajo del equipo se dividió de manera equitativa en
 | **TS001 / CC07** | Despliegue en GitHub Pages | Configuración del pipeline de despliegue continuo desde la rama `main`. | 2 | Asmat Alminco, Martin | Done |
 | **DOC01** | Informe Capítulo I | Introducción, problema, objetivos, justificación y restricciones. | 5 | Linares Rodríguez, Franco Orlando | Done |
 | **DOC02** | Informe Capítulo II | Análisis del dominio, entrevistas, User Personas, Empathy Maps. | 6 | Ayllon Pauccar, Juan David | Done |
-| **DOC03** | Informe Capítulo III | Impact Mapping, Event Storming, 40 US + 12 TS y Product Backlog. | 8 | Meza Tataje, David / Taza Curay, Eduardo M. | Done |
+| **DOC03** | Informe Capítulo III | Impact Mapping, Event Storming, 43 US + 15 TS y Product Backlog. | 8 | Meza Tataje, David / Taza Curay, Eduardo M. | Done |
 | **DOC04** | Informe Capítulo IV | Arquitectura de Software, Estilo de Arquitectura y Vista de Contexto C4. | 6 | Asmat Alminco, Martin | Done |
 | **DOC05** | Informe Capítulo V | Configuration Management, Sprint Planning 1 y Evidencias de Sprint. | 5 | Meza Tataje, David | Done |
 
@@ -3069,7 +3453,7 @@ Durante el Sprint 1, el equipo mantuvo una comunicación fluida y organizada par
 * **Discord:** Canal principal para reuniones diarias (Daily Standups), sesiones de pair-programming para la Landing Page y resolución de dudas sobre la documentación.
 * **Google Meet:** Plataforma utilizada para las reuniones formales de Sprint Planning 1, revisión del avance y retrospectiva del primer hito (TB1).
 * **WhatsApp:** Medio de comunicación rápida para alertas y coordinación inmediata entre integrantes.
-* **Zoho Sprints:** Herramienta utilizada para la gestión ágil del tablero Kanban del Sprint 1, control de estados (*To Do*, *In Process*, *Done*) y asignación de tareas por integrante.
+* **GitHub Projects:** Herramienta utilizada para la gestión ágil del tablero Kanban del Sprint 1, control de estados (*To Do*, *In Process*, *Done*) y asignación de tareas por integrante.
 
 ##### Source Code Management
 Se utilizó **GitHub** como repositorio centralizado bajo la organización del equipo. Se siguió el modelo **Git Flow**, creando ramas de trabajo de tipo `feature/` vinculadas a cada sección del informe o componente de la Landing Page, aplicando estrictamente el estándar de **Conventional Commits** (`feat:`, `docs:`, `style:`, `fix:`).
@@ -3108,7 +3492,7 @@ Se utilizó **GitHub** como repositorio centralizado bajo la organización del e
 
 | Integrante | Rol / Bounded Contexts Asignados | Responsabilidades Principales en Sprint 2 |
 | :--- | :--- | :--- |
-| **Meza Tataje, David** | Team Lead / Bounded Context Leader | Liderazgo del Bounded Context de **Veterinary and Health** y co-liderazgo de **Reports and Analytics**. Desarrollo de las vistas de citas médicas con filtros por origen (*RANCHER_REQUEST* y *TECHNICAL_VISIT*), ficha de detalle de cita, registro de diagnóstico clínico (US028), prescripción de tratamiento (US029) y carnet de vacunas. |
+| **Meza Tataje, David** | Team Lead / Bounded Context Leader | Liderazgo del Bounded Context de **Veterinary and Health** y co-liderazgo de **Reports and Analytics**. Desarrollo de las vistas de citas médicas con filtros por origen (*RANCHER_REQUEST* y *TECHNICAL_VISIT*), ficha de detalle de cita, registro de diagnóstico clínico (US033), prescripción de tratamiento (US034) y carnet de vacunas. |
 | **Linares Rodríguez, Franco Orlando** | Frontend Developer / Bounded Context Leader | Liderazgo del Bounded Context de **Livestock Management** y co-liderazgo de **Reports and Analytics**. Desarrollo del CRUD de bovinos (alta, edición, estado de salud), gestión de lotes/corrales y consolidación de reportes de rendimiento ganadero. |
 | **Ayllon Pauccar, Juan David** | UX/UI Lead / Bounded Context Leader | Liderazgo del Bounded Context de **Payments** y co-liderazgo de **Reproductive Management**. Desarrollo del flujo de suscripciones, historial de pagos, pasarela simulada y registro de gestaciones/partos. |
 | **Asmat Alminco, Martin** | DevOps / Bounded Context Leader | Liderazgo del Bounded Context de **IAM (Identity & Access Management)** y co-liderazgo de **Reproductive Management**. Desarrollo de inicio de sesión, registro de usuarios, guardias de autenticación JWT y seguimiento reproductivo del ganado. |
@@ -3120,20 +3504,20 @@ Se utilizó **GitHub** como repositorio centralizado bajo la organización del e
 
 | US / TS / Task ID | Bounded Context | Título / Descripción de Tarea | Estimación (Horas) | Integrante Asignado | Estado |
 | :--- | :--- | :--- | :---: | :--- | :---: |
-| **US005 / CC08** | IAM | Pantalla e interfaz de Inicio de Sesión y autenticación con credenciales. | 4 | Asmat Alminco, Martin | Done |
-| **US006 / CC09** | IAM | Registro de nuevos usuarios y selección de rol (*RANCHER* / *VETERINARIAN*). | 4 | Asmat Alminco, Martin | Done |
-| **US007 / CC10** | Livestock | Vista de catálogo y registro individual de bovinos (arete, raza, peso, lote). | 5 | Linares Rodríguez, Franco Orlando | Done |
-| **US008 / CC11** | Livestock | Módulo de gestión y transferencia de bovinos entre Lotes / Corrales. | 4 | Linares Rodríguez, Franco Orlando | Done |
-| **US027 / CC12** | Veterinary & Health | Dashboard de citas veterinarias con filtrado por origen (*Ganadero* vs *Visita Técnica*). | 6 | Meza Tataje, David | Done |
-| **US027 / CC13** | Veterinary & Health | Formulario dedicado para agendar nuevas Citas / Visitas Técnicas de campo. | 4 | Meza Tataje, David | Done |
-| **US028 / CC14** | Veterinary & Health | Vista interactiva de Registro de Diagnóstico Clínico y nivel de gravedad. | 5 | Meza Tataje, David | Done |
-| **US029 / CC15** | Veterinary & Health | Vista de Prescripción de Tratamiento Médico y dosificación de fármacos. | 4 | Meza Tataje, David | Done |
-| **TS005 / CC16** | Veterinary & Health | Formulario y carnet de Registro de Vacunas Aplicadas (*External Data DTO*). | 4 | Meza Tataje, David | Done |
-| **US018 / CC17** | Reproductive | Módulo de monitoreo de gestaciones, fechas probables de parto y secado. | 5 | Ayllon Pauccar, Juan David / Asmat Alminco, M. | Done |
-| **US021 / CC18** | Payments | Pantalla de planes de suscripción SaaS, historial de pagos y facturación. | 4 | Ayllon Pauccar, Juan David | Done |
-| **US024 / CC19** | Notifications | Centro de alertas sanitarias en tiempo real y recordatorios de vacunas/citas. | 4 | Taza Curay, Eduardo Miguel | Done |
-| **US025 / CC20** | Profile | Gestor de perfil de usuario, datos personales y preferencias de cuenta. | 3 | Taza Curay, Eduardo Miguel | Done |
-| **US031 / CC21** | Reports & Analytics | Dashboard consolidado con reportes productivos, sanitarios y exportación PDF. | 6 | Linares Rodríguez, Franco / Meza Tataje, David | Done |
+| **US006 / CC08** | IAM | Pantalla e interfaz de Inicio de Sesión y autenticación con credenciales. | 4 | Asmat Alminco, Martin | Done |
+| **US005 / CC09** | IAM | Registro de nuevos usuarios y selección de rol (*RANCHER* / *VETERINARIAN*). | 4 | Asmat Alminco, Martin | Done |
+| **US008, US009, US010 / CC10** | Livestock | Vista de catálogo y registro individual de bovinos (arete, raza, peso, lote). | 5 | Linares Rodríguez, Franco Orlando | Done |
+| **US012, US013 / CC11** | Livestock | Módulo de gestión y transferencia de bovinos entre Lotes / Corrales. | 4 | Linares Rodríguez, Franco Orlando | Done |
+| **US025 / CC12** | Veterinary & Health | Dashboard de citas veterinarias con filtrado por origen (*Ganadero* vs *Visita Técnica*). | 6 | Meza Tataje, David | Done |
+| **US032, US024 / CC13** | Veterinary & Health | Formulario dedicado para agendar nuevas Citas / Visitas Técnicas de campo. | 4 | Meza Tataje, David | Done |
+| **US033 / CC14** | Veterinary & Health | Vista interactiva de Registro de Diagnóstico Clínico y nivel de gravedad. | 5 | Meza Tataje, David | Done |
+| **US034 / CC15** | Veterinary & Health | Vista de Prescripción de Tratamiento Médico y dosificación de fármacos. | 4 | Meza Tataje, David | Done |
+| **US035 / CC16** | Veterinary & Health | Formulario y carnet de Registro de Vacunas Aplicadas (*External Data DTO*). | 4 | Meza Tataje, David | Done |
+| **US036, US037, US038 / CC17** | Reproductive | Módulo de monitoreo de gestaciones, fechas probables de parto y secado. | 5 | Ayllon Pauccar, Juan David / Asmat Alminco, M. | Done |
+| **US041, US042 / CC18** | Payments | Pantalla de planes de suscripción SaaS, historial de pagos y facturación. | 4 | Ayllon Pauccar, Juan David | Done |
+| **US031 / CC19** | Notifications | Centro de alertas sanitarias en tiempo real y recordatorios de vacunas/citas. | 4 | Taza Curay, Eduardo Miguel | Done |
+| **US043 / CC20** | Profile | Gestor de perfil de usuario, datos personales y preferencias de cuenta. | 3 | Taza Curay, Eduardo Miguel | Done |
+| **US027, US028, US030 / CC21** | Reports & Analytics | Dashboard consolidado con reportes productivos, sanitarios y exportación PDF. | 6 | Linares Rodríguez, Franco / Meza Tataje, David | Done |
 
 ---
 
@@ -3165,7 +3549,7 @@ Se implementaron y ejecutaron satisfactoriamente las vistas y los flujos interac
   <p align="center"><img src="assets/imagenes-caratula/livestock-view.png" alt="Catálogo de ganado y lotes" width="75%"></p>
 
 * **Veterinary and Health (Meza Tataje, David):**
-  El flujo contempla cinco vistas conectadas: (1) tablero de citas solicitadas por los ganaderos, con indicadores, búsqueda, filtros e historial; (2) formulario para registrar una solicitud de cita veterinaria; (3) detalle de la cita y del bovino atendido; (4) registro de síntomas, causas probables y gravedad del diagnóstico (US028); y (5) prescripción de tratamientos (US029) y registro de vacunas. La captura muestra el tablero de citas y su seguimiento.
+  El flujo contempla cinco vistas conectadas: (1) tablero de citas solicitadas por los ganaderos, con indicadores, búsqueda, filtros e historial; (2) formulario para registrar una solicitud de cita veterinaria; (3) detalle de la cita y del bovino atendido; (4) registro de síntomas, causas probables y gravedad del diagnóstico (US033); y (5) prescripción de tratamientos (US034) y registro de vacunas. La captura muestra el tablero de citas y su seguimiento.
 
   <p align="center"><img src="assets/imagenes-caratula/apoinmets-view.png" alt="Tablero de citas solicitadas por ganaderos" width="75%"></p>
 
@@ -3227,7 +3611,7 @@ Durante el Sprint 2, el equipo aplicó metodologías ágiles de trabajo colabora
 ##### Project Management
 * **Discord:** Canal de comunicación diaria para Daily Standups, revisión de la estructura de componentes en Angular y sesiones de pair-programming.
 * **Google Meet:** Reuniones semanales para la revisión de avance del Sprint 2, demostración de software funcional (Sprint Review) y retrospectiva.
-* **Zoho Sprints:** Tablero Kanban para el seguimiento de tareas por estado (*To Do*, *In Process*, *To Review*, *Done*) y control de los Story Points completados.
+* **GitHub Projects:** Tablero Kanban para el seguimiento de tareas por estado (*To Do*, *In Process*, *To Review*, *Done*) y control de los Story Points completados.
 
 ##### Source Code Management
 Se utilizó **GitHub** aplicando estrictamente **Git Flow**. Cada desarrollador trabajó en ramas específicas nombradas según su módulo (ej. `feature/veterinary-and-health`, `feature/livestock-management`, `feature/iam`), realizando commits estructurados bajo el estándar de **Conventional Commits** (`feat:`, `fix:`, `docs:`, `style:`).
@@ -3292,17 +3676,17 @@ Siguiendo la recomendación de priorización de la evaluación TB1, el Sprint Ba
 
 | Technical / User Story ID | Bounded Context | Tarea Backend / Integración y Endpoint Asociado | Est. (Horas) | Responsable | Alcance / Estado |
 | :--- | :--- | :--- | :---: | :--- | :---: |
-| **TS002** *(US005)* | IAM *(Crítico)* | Configuración de Spring Security, filtro JWT y endpoint `POST /api/v1/authentication/sign-in` con emisión de rol (`RANCHER` / `VETERINARIAN`). | 6 | Asmat Alminco, Martin | Implementado y Verificado (**Done**) |
-| **TS003** *(US006)* | IAM *(Crítico)* | Endpoint `POST /api/v1/authentication/sign-up` con encriptación BCrypt y guardias de autorización por rol en rutas protegidas. | 4 | Asmat Alminco, Martin | Implementado y Verificado (**Done**) |
-| **TS004** *(US007, US008)* | Livestock *(Crítico)* | Endpoints REST CRUD (`/api/v1/animals`, `/api/v1/lots`) con validación de arete único por ganadero y persistencia en BD relacional. | 6 | Linares Rodríguez, Franco Orlando | Implementado y Verificado (**Done**) |
-| **TS005** *(US027)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/appointments`) soportando origen `RANCHER_REQUEST` y `TECHNICAL_VISIT`, vinculados a `animalId` existente. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
-| **TS006** *(US028, US029)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/medical-records`, `/api/v1/treatments`) con validación de rol `VETERINARIAN` y actualización de estado de cita. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
-| **TS007** *(US030)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/vaccines`) con validación anti-duplicados, trazabilidad de profesional y consulta de historial por el ganadero. | 5 | Meza Tataje, David | Implementado y Verificado (**Done**) |
-| **TS008** *(US024)* | Notifications *(Crítico)* | Endpoints REST (`/api/v1/notifications`) para alertas sanitarias pendientes y cierre automático al completarse la cita/vacuna. | 5 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
-| **TS009** *(US025)* | Profile | Endpoints REST (`/api/v1/profiles`) para actualización de datos de contacto y preferencias del productor/veterinario. | 3 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
-| **TS010** *(US018, US019)* | Reproductive *(Complementario)* | Endpoints REST (`/api/v1/reproductive-records`) para seguimiento gestacional y fechas estimadas de parto. | 4 | Ayllon Pauccar, Juan / Asmat Alminco, Martin | Implementado (**Done** – Flujo base) |
-| **TS011** *(US021, US022)* | Payments *(Complementario)* | Endpoints REST (`/api/v1/subscriptions`, `/api/v1/payments`) para registro de planes SaaS e historial de comprobantes. | 4 | Ayllon Pauccar, Juan David | Implementado (**Done** – Flujo base) |
-| **TS012** *(US031)* | Reports *(Complementario)* | Endpoint `GET /api/v1/reports/summary` con conteos reales desde BD (exportación avanzada PDF/Excel queda como mejora futura). | 3 | Linares Rodríguez, Franco / Meza Tataje, David | Implementado (**Done** – KPIs reales) |
+| **TS003** *(US005)* | IAM *(Crítico)* | Endpoint `POST /api/v1/authentication/sign-up` con encriptación BCrypt y guardias de autorización por rol en rutas protegidas. | 4 | Asmat Alminco, Martin | Implementado y Verificado (**Done**) |
+| **TS004** *(US006)* | IAM *(Crítico)* | Configuración de Spring Security, filtro JWT y endpoint `POST /api/v1/authentication/sign-in` con emisión de rol (`RANCHER` / `VETERINARIAN`). | 6 | Asmat Alminco, Martin | Implementado y Verificado (**Done**) |
+| **TS005, TS006, TS007** *(US008–US013)* | Livestock *(Crítico)* | Endpoints REST CRUD (`/api/v1/animals`, `/api/v1/lots`) con validación de arete único por ganadero y persistencia en BD relacional. | 6 | Linares Rodríguez, Franco Orlando | Implementado y Verificado (**Done**) |
+| **TS005** *(US032, US024–US026)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/appointments`) soportando origen `RANCHER_REQUEST` y `TECHNICAL_VISIT`, vinculados a `animalId` existente. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
+| **TS006** *(US033, US034)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/medical-records`, `/api/v1/treatments`) con validación de rol `VETERINARIAN` y actualización de estado de cita. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
+| **TS007** *(US035, US029)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/vaccines`) con validación anti-duplicados, trazabilidad de profesional y consulta de historial por el ganadero. | 5 | Meza Tataje, David | Implementado y Verificado (**Done**) |
+| **TS011** *(US031)* | Notifications *(Crítico)* | Endpoints REST (`/api/v1/notifications`) para alertas sanitarias pendientes y cierre automático al completarse la cita/vacuna. | 5 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
+| **TS015** *(US043)* | Profile | Endpoints REST (`/api/v1/profiles`) para actualización de datos de contacto y preferencias del productor/veterinario. | 3 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
+| **TS012, TS013** *(US036–US040)* | Reproductive *(Complementario)* | Endpoints REST (`/api/v1/reproductive-records`) para seguimiento gestacional y fechas estimadas de parto. | 4 | Ayllon Pauccar, Juan / Asmat Alminco, Martin | Implementado (**Done** – Flujo base) |
+| **TS014** *(US041, US042)* | Payments *(Complementario)* | Endpoints REST (`/api/v1/subscriptions`, `/api/v1/payments`) para registro de planes SaaS e historial de comprobantes. | 4 | Ayllon Pauccar, Juan David | Implementado (**Done** – Flujo base) |
+| **TS010** *(US027, US028, US030)* | Reports *(Complementario)* | Endpoint `GET /api/v1/reports/summary` con conteos reales desde BD (exportación avanzada PDF/Excel queda como mejora futura). | 3 | Linares Rodríguez, Franco / Meza Tataje, David | Implementado (**Done** – KPIs reales) |
 
 
 ---
@@ -3344,15 +3728,15 @@ En cumplimiento de la **Demostración Mínima Exigible** establecida en la revis
 
 | Escenario / Story ID | Tipo de Prueba | Criterio Verificado en Backend + Frontend | Resultado HTTP / UI | Estado |
 | :--- | :--- | :--- | :--- | :---: |
-| **Escenario A.1** *(TS004 / US007)* | Flujo Normal E2E | El productor (`RANCHER`) registra un bovino con arete único en la base de datos relacional asociado a su hato. | `201 Created` + visible en catálogo | Done |
-| **Escenario A.2** *(TS005 / US027)* | Flujo Normal E2E | Se programa una cita / vacunación preventiva vinculada al identificador del bovino y al veterinario asignado. | `201 Created` + cita en estado `scheduled` | Done |
-| **Escenario A.3** *(TS006, TS007 / US028–US030)* | Flujo Normal E2E | El veterinario autorizado (`VETERINARIAN`) inicia sesión, registra el diagnóstico clínico, prescribe tratamiento y registra la vacuna aplicada. | `201 Created` + cita pasa a `completed` | Done |
-| **Escenario A.4** *(TS007 / US012)* | Flujo Normal E2E | El productor consulta el perfil de su animal y visualiza la nueva entrada en el historial sanitario con fecha, dosis y responsable veterinario. | `200 OK` + historial sincronizado | Done |
-| **Escenario B.1** *(TS004 / US007)* | Validación de Negocio | Intentar registrar un bovino con un número de arete ya existente dentro del mismo hato o con campos obligatorios vacíos. | `400 Bad Request` + mensaje descriptivo | Done |
-| **Escenario B.2** *(TS007 / US030)* | Validación de Negocio | Intentar registrar una vacuna sobre un `animalId` inexistente o duplicar la misma dosis en la misma fecha. | `404 Not Found` / `409 Conflict` | Done |
-| **Escenario B.3** *(TS002 / US005)* | Seguridad y Permisos | Intentar registrar un diagnóstico clínico o vacuna autenticándose con rol `RANCHER` o sin token JWT. | `401 Unauthorized` / `403 Forbidden` | Done |
-| **Escenario C.1** *(TS008 / US024)* | Estado de Alertas | Al programar un control sanitario próximo, el sistema genera una notificación pendiente vinculada al animal. | `201 Created` + alerta `PENDING` | Done |
-| **Escenario C.2** *(TS008 / US024)* | Estado de Alertas | Una vez que el veterinario completa la atención o aplica la vacuna, la notificación deja de mostrarse como pendiente y pasa a `COMPLETED`. | `200 OK` + alerta actualizada | Done |
+| **Escenario A.1** *(TS005 / US008)* | Flujo Normal E2E | El productor (`RANCHER`) registra un bovino con arete único en la base de datos relacional asociado a su hato. | `201 Created` + visible en catálogo | Done |
+| **Escenario A.2** *(TS005 / US024)* | Flujo Normal E2E | Se programa una cita / vacunación preventiva vinculada al identificador del bovino y al veterinario asignado. | `201 Created` + cita en estado `scheduled` | Done |
+| **Escenario A.3** *(TS006, TS007 / US033, US034, US035)* | Flujo Normal E2E | El veterinario autorizado (`VETERINARIAN`) inicia sesión, registra el diagnóstico clínico, prescribe tratamiento y registra la vacuna aplicada. | `201 Created` + cita pasa a `completed` | Done |
+| **Escenario A.4** *(TS007 / US029)* | Flujo Normal E2E | El productor consulta el perfil de su animal y visualiza la nueva entrada en el historial sanitario con fecha, dosis y responsable veterinario. | `200 OK` + historial sincronizado | Done |
+| **Escenario B.1** *(TS005 / US008)* | Validación de Negocio | Intentar registrar un bovino con un número de arete ya existente dentro del mismo hato o con campos obligatorios vacíos. | `400 Bad Request` + mensaje descriptivo | Done |
+| **Escenario B.2** *(TS007 / US035)* | Validación de Negocio | Intentar registrar una vacuna sobre un `animalId` inexistente o duplicar la misma dosis en la misma fecha. | `404 Not Found` / `409 Conflict` | Done |
+| **Escenario B.3** *(TS004 / US006)* | Seguridad y Permisos | Intentar registrar un diagnóstico clínico o vacuna autenticándose con rol `RANCHER` o sin token JWT. | `401 Unauthorized` / `403 Forbidden` | Done |
+| **Escenario C.1** *(TS011 / US031)* | Estado de Alertas | Al programar un control sanitario próximo, el sistema genera una notificación pendiente vinculada al animal. | `201 Created` + alerta `PENDING` | Done |
+| **Escenario C.2** *(TS011 / US031)* | Estado de Alertas | Una vez que el veterinario completa la atención o aplica la vacuna, la notificación deja de mostrarse como pendiente y pasa a `COMPLETED`. | `200 OK` + alerta actualizada | Done |
 
 **Evidencia de las pruebas sobre Swagger UI (OpenAPI 3), ejecutadas con autenticación Bearer JWT:**
 
@@ -3502,15 +3886,15 @@ Durante el Sprint 3 se realizó el despliegue en producción del Backend REST AP
   1. Configuración del `Dockerfile` multi-stage con JDK 27 y Maven en la raíz del repositorio `vantara-platform`.
   2. Despliegue en la instancia EC2 y configuración de variables de entorno (`SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`, `JWT_SECRET`).
   3. Verificación de generación de esquema relacional y disponibilidad de endpoints REST.
-* **URL del Backend en Producción:** `http://13.184.100.191:8080` *(IP pública de EC2; puede cambiar al detener/iniciar la instancia si no se usa Elastic IP)*
+* **URL del Backend en Producción:** `http://77.113.110.44:8080` 
 
 **2. Frontend Web Application v2.0 (Angular 22)**
-* **Plataforma utilizada:** GitHub Pages y Render.
+* **Plataforma utilizada:** Azure
 * **Pasos realizados para el despliegue:**
   1. Actualización de `src/environments/environment.ts` apuntando a la URL productiva del backend en Spring Boot (`http://13.184.100.191:8080`).
   2. Despliegue continuo desde la rama `main` de `vantara-webapp` (`npm run build`).
   3. Verificación en navegador de los Escenarios A, B y C en entorno público.
-* **URL de la Aplicación Web en Producción:** `https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-webapp/` *(desplegada en GitHub Pages y Render; versión final sujeta a la integración completa con el backend)*
+* **URL de la Aplicación Web en Producción:** `https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-webapp/` 
 
 <p align="center"><img src="assets/sprint3/img-cloud-deployment.png" alt="despliegue-produccion-backend-frontend" width="75%"></p>
 
@@ -3534,6 +3918,114 @@ Se aplicó **Git Flow** (`main`, `develop`, `feature/*`) en los repositorios `va
 | **Asmat Alminco, Martin** | Configuración base de Spring Boot, seguridad **IAM** (Spring Security, JWT, permisos `RANCHER`/`VETERINARIAN`), co-desarrollo de **Reproductive Management** y despliegue continuo en la nube. |
 | **Taza Curay, Eduardo Miguel** | Desarrollo en Spring Boot de **Notifications & Scheduling** (alertas sanitarias pendientes y cierre automático tras atención) y **Profile Management**. |
 | **Ayllon Pauccar, Juan David** | Desarrollo en Spring Boot de **Payments** (planes SaaS e historial de facturación), co-desarrollo de **Reproductive Management** y validación UI/UX de flujos integrados. |
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Detalle |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 |
+| **Date** | 2026-11-24 |
+| **Time** | 08:00 PM |
+| **Location** | Reunión virtual mediante Discord |
+| **Prepared By** | Meza Tataje, David |
+| **Attendees** | Linares Rodríguez, Franco Orlando / Ayllon Pauccar, Juan David / Taza Curay, Eduardo Miguel / Asmat Alminco, Martin / Meza Tataje, David |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 se completó la API REST en Spring Boot, la persistencia relacional, la documentación OpenAPI/Swagger y la integración de la Web Application con el backend desplegado. |
+| **Sprint 3 Retrospective Summary** | El equipo priorizó cerrar correcciones de diseño y consolidar la versión final sin ampliar innecesariamente el dominio. |
+| **Sprint 4 Goal** | Consolidar la versión final de Hatarium mediante un servicio IoT simulado para monitorear pulso y temperatura, generar alertas y reportes, y aplicar las correcciones de diseño pendientes, implementando el IoT tanto en el frontend (vistas de monitoreo y reportes) como en el backend (endpoints de telemetría y detección de anomalías). |
+| **Sprint 4 Velocity** | 27 Story Points |
+| **Sum of Story Points** | 27 |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+| Integrante | Responsabilidades principales en Sprint 4 |
+| :--- | :--- |
+| **Meza Tataje, David** | Coordinación; flujo de anomalías IoT, cita automática e historial sanitario en Veterinary & Health. |
+| **Linares Rodríguez, Franco Orlando** | Vista de monitoreo y reportes de telemetría en Reports & Analytics/Livestock Management. |
+| **Asmat Alminco, Martin** | Endpoints de telemetría simulada, integración del servicio externo simulado y despliegue. |
+| **Taza Curay, Eduardo Miguel** | Notificaciones automáticas ante anomalías y correcciones de UX. |
+| **Ayllon Pauccar, Juan David** | Correcciones de diseño y validación de los flujos integrados. |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint 4 se enfoca en consolidar la solución. El IoT se presenta como una integración simulada: no se implementa hardware real ni se crea un nuevo Bounded Context.
+
+| ID | Tarea | Descripción | Horas | Responsable | Estado |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **US014** | Monitorear signos vitales | Asignar una pulsera simulada al bovino y mostrar pulso y temperatura en tiempo real. | 5 | Linares / Meza | Done |
+| **US015** | Gestionar anomalías | Detectar valores anormales, notificar al ganadero, generar una cita y registrar hora/duración en el historial. | 6 | Meza / Taza | Done |
+| **TS008** | API de telemetría simulada | Exponer ingesta, consulta y reportes de lecturas IoT. | 5 | Asmat | Done |
+| **US014** | Reportes de telemetría | Generar reportes de las lecturas de pulso y temperatura por animal y rango de fechas. | 4 | Linares | Done |
+| **Correcciones UX** | Ajustes finales | Corregir fechas, plurales, colores de alertas y etiquetas internas. | 4 | Ayllon / Taza | Done |
+| **Cierre** | Release final | Verificar despliegue final, documentación y videos. | 3 | Todo el equipo | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+| Repositorio | Rama | Commit | Descripción | Fecha |
+| :--- | :--- | :--- | :--- | :--- |
+| `vantara-platform` | `develop` | Sprint 4 release | `feat: add simulated IoT telemetry endpoints` | 24/11/2026 |
+| `vantara-webapp` | `develop` | Sprint 4 release | `feat: add IoT vitals view and telemetry reports` | 24/11/2026 |
+
+<p align="center"><img src="assets/sprint4/img-github-commits.png" alt="historial de commits del Sprint 4" width="75%"></p>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Se implementó el servicio IoT en ambas capas: en el **frontend** se desarrollaron las vistas de monitoreo de signos vitales, los reportes de telemetría y las correcciones de diseño; en el **backend** se expusieron los endpoints de ingesta de lecturas, detección de anomalías y generación automática de notificaciones y citas. Las evidencias visuales se presentan a continuación.
+
+* **Monitoreo de signos vitales:**
+
+  <p align="center"><img src="assets/sprint4/img-iot-vitals-1.png" alt="monitoreo simulado de pulso y temperatura" width="75%"></p>
+
+* **Anomalía, notificación y cita automática:**
+
+  <p align="center"><img src="assets/sprint4/img-iot-anomalia-1.png" alt="anomalia IoT y notificacion automatica" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-iot-anomalia-2.png" alt="cita veterinaria generada automaticamente" width="75%"></p>
+
+* **Reporte por animal y rango de fechas:**
+
+  <p align="center"><img src="assets/sprint4/img-iot-reportes.png" alt="reporte de telemetria por animal y fecha" width="75%"></p>
+
+* **Correcciones de diseño y usabilidad:**
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux.png" alt="correcciones de diseño UX" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux-2.png" alt="correcciones de diseño UX" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux-3.png" alt="correccion de diseño UX 3" width="75%"></p>
+
+  <p align="center"><img src="assets/sprint4/img-correcciones-ux-4.png" alt="correccion de diseño UX 4" width="75%"></p>
+
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+| Verbo | Endpoint | Descripción |
+| :--- | :--- | :--- |
+| `POST` | `/api/v1/telemetry/readings` | Ingesta simulada de pulso y temperatura. |
+| `GET` | `/api/v1/animals/{animalId}/vitals` | Consulta de signos vitales recientes. |
+| `GET` | `/api/v1/telemetry/reports?animalIds=&from=&to=` | Reporte por animales y rango de fechas. |
+| `GET` | `/api/v1/notifications` | Consulta de alertas generadas por anomalías. |
+| `POST` | `/api/v1/appointments` | Registro de la cita generada ante una anomalía. |
+
+Swagger: `http://77.113.110.44:8080/swagger-ui/index.html`
+
+<p align="center"><img src="assets/sprint4/img-iot-swagger-1.png" alt="documentacion swagger de endpoints IoT" width="75%"></p>
+
+<p align="center"><img src="assets/sprint4/img-iot-swagger-2.png" alt="documentacion swagger de endpoints IoT 2" width="75%"></p>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+* **Landing Page:** GitHub Pages — `https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-website/`
+* **Frontend:** Azure Static Web Apps — `https://polite-glacier-00ccb7310.3.azurestaticapps.net/`
+* **Backend:** AWS EC2 + MySQL — `http://77.113.110.44:8080`
+
+<p align="center"><img src="assets/sprint4/deploy-backend-final.png" alt="despliegue final de Hatarium" width="75%"></p>
+
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+El equipo coordinó mediante Discord y Google Meet, utilizó GitHub Projects para organizar tareas y aplicó Git Flow, Pull Requests y Conventional Commits en `vantara-platform`, `vantara-webapp` y `vantara-report`. Todos los integrantes colaboraron en el IoT simulado y en las correcciones finales.
 
 ## 5.3. Validation Interviews
 
@@ -3596,7 +4088,7 @@ Entrevista 1
 
 <img src="assets/evidencia-entrevista-ganadero4.png" alt="Captura de la entrevista al productor ganadero">
 
-**Imagen 2.** Evidencia visual de la entrevista al productor ganadero.
+**Imagen 1.** Evidencia visual de la entrevista al productor ganadero.
 
 **Link de la entrevista:** [Entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a860_upc_edu_pe/IQDlp-H6NN2hRqYTQi8qT7_vAbCO6doB3f1poyNA9xOmFfk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wa5GnE)
 
@@ -3632,7 +4124,7 @@ Entrevista 3
 
 <img src="assets/evidencia-validation-ganadero3.png" alt="Captura de la entrevista al productor ganadero">
 
-**Imagen 2.** Evidencia visual de la entrevista al productor ganadero.
+**Imagen 3.** Evidencia visual de la entrevista al productor ganadero.
 
 **Link de la entrevista:** [Entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416272_upc_edu_pe/IQDbro5ibM70RJuoVV1iB6H7AaUw4SwnkK7d6w97eme1PAk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cBBpsc)
 
@@ -3814,9 +4306,17 @@ Eliminar la etiqueta "Módulo Operativo", usar un color neutro o verde cuando no
 
 ## 5.4. Video About-the-Product
 
+El Video About-the-Product de Hatarium presenta, con un tono promocional, el modelo de negocio de Vantara y las principales características de la plataforma de gestión ganadera. En el video se muestra un recorrido por los módulos principales —gestión de ganado y lotes, historial clínico veterinario, seguimiento reproductivo, control de alimentación y notificaciones— y se incluye la opinión de un productor ganadero que participó en las entrevistas de validación, evidenciando el valor de la solución para los segmentos objetivo.
+
 <img src="assets/about-the-product.png" width="500"/>
 
-**Link de video:** [About-the-product](https://youtu.be/6qorrOf7LjU)
+**Evidencia:**
+
+| Tiempo Inicio | Tiempo Fin |
+| :---: | :---: |
+| 00:00 | 13:02 |
+
+**YouTube:** [About-the-product](https://youtu.be/6qorrOf7LjU)
 
 
 # Conclusiones y Recomendaciones
@@ -3852,10 +4352,31 @@ Finalmente, se recomienda completar la documentación pendiente de los capítulo
 Agronegocios. (2023, 5 mayo). Cinco apps que le ayudan a gestionar una finca dedicada a las actividades ganaderas. AGRONEGOCIOS. https://www.agronegocios.co/finca/cinco-apps-que-le-ayudan-a-gestionar-una-finca-dedicada-a-las-actividades-ganaderas-3609083
 
 
+# Video About-the-Team
+
+En este video hemos explicado las actividades realizadas y cómo hemos trabajado en equipo durante el desarrollo de nuestro producto Hatarium. Incluye escenas de las sesiones de trabajo real del equipo, la retrospectiva del grupo y el testimonio ante cámara de cada integrante describiendo las actividades realizadas, los outcomes alcanzados y las competencias desarrolladas a lo largo del proyecto.
+
+<div align="center">
+  <img src="assets/about-the-team.png" alt="About The Team" style="max-width: 60%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+</div>
+
+**Link del video:** [About-the-Team](https://youtu.be/Z8x_SzgnmT8)
+
 # Anexos
 
-**Despliegue de la aplicación web:** [Hatarium Web App](https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-webapp/)
-
-**Repositorio de la Fake API:** [vantara-fake-api](https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-fake-api.git)
-
-**About the Team:** [about-the-team](https://youtu.be/Z8x_SzgnmT8)
+| Recurso | URL |
+| :--- | :--- |
+| Organización del proyecto | https://github.com/upc-pre-202620-1asi0729-7800-vantara |
+| Repositorio del reporte | https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-report |
+| Repositorio de la Landing Page | https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-website |
+| Repositorio del Frontend | https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-webapp |
+| Repositorio del Backend | https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-platform |
+| Repositorio de la Fake API | https://github.com/upc-pre-202620-1asi0729-7800-vantara/vantara-fake-api |
+| Landing Page desplegada | https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-website/ |
+| Frontend desplegado | https://polite-glacier-00ccb7310.3.azurestaticapps.net/ |
+| Backend desplegado (Swagger UI) | http://13.184.100.191:8080/swagger-ui/index.html |
+| Video de exposición AV2 | https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202516291_upc_edu_pe/IQA3Q6SFnnKcSqA2dsvJWXjnAQuHNjS4v_lhtnn2gU11NFU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bbEqnL |
+| Video de exposición TB1 | https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202516291_upc_edu_pe/IQBGTMvD37YeR4EcZPbAdspUAWpLNOw2wADaFhpQJ_WRIh8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nvQ6ow |
+| Video de exposición TB2 | https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202516291_upc_edu_pe/IQDluUM3KibRRJeNfWaql1d3AaBCzYtiJvZxFvfzsPm2wLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=So3d9j |
+| Video About-the-Product | https://youtu.be/6qorrOf7LjU |
+| Video About-the-Team | https://youtu.be/Z8x_SzgnmT8 |
