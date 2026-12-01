@@ -1,4 +1,6 @@
-![Logo de la upc](assets/imagenes-caratula/logo-upc.png)
+<div align="center">
+
+<img src="assets/imagenes-caratula/logo-upc.png" alt="Logo de la upc" width="200"/>
 
 # Universidad Peruana de Ciencias Aplicadas
 
@@ -22,17 +24,43 @@
 
 ### Integrantes:
 
-| Código     | Apellidos y Nombres                |
-|------------|------------------------------------|
-| U20241B645 | Linares Rodríguez, Franco Orlando   |
-| U20241A860 | Ayllón Pauccar, Juan David          | 
-| U20241D483 | Taza Curay, Eduardo Miguel          | 
-| U202416272 | Asmat Alminco, Martín              | 
-| U202516291 | Meza Tataje, David                 | 
+<table>
+  <thead>
+    <tr>
+      <th align="center">Código</th>
+      <th align="center">Apellidos y Nombres</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">U20241B645</td>
+      <td align="left">Linares Rodríguez, Franco Orlando</td>
+    </tr>
+    <tr>
+      <td align="center">U20241A860</td>
+      <td align="left">Ayllón Pauccar, Juan David</td>
+    </tr>
+    <tr>
+      <td align="center">U20241D483</td>
+      <td align="left">Taza Curay, Eduardo Miguel</td>
+    </tr>
+    <tr>
+      <td align="center">U202416272</td>
+      <td align="left">Asmat Alminco, Martín</td>
+    </tr>
+    <tr>
+      <td align="center">U202516291</td>
+      <td align="left">Meza Tataje, David</td>
+    </tr>
+  </tbody>
+</table>
 
-### Noviembre 2026
+### Diciembre 2026
 
----
+</div>
+
+<div style="page-break-after: always;"></div>
+
 
 # Registro de Versiones del Informe
 
@@ -4347,8 +4375,8 @@ En este video hemos explicado las actividades realizadas y cómo hemos trabajado
 | Landing Page desplegada | https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-website/ |
 | Frontend desplegado | https://polite-glacier-00ccb7310.3.azurestaticapps.net/ |
 | Backend desplegado (Swagger UI) | http://13.184.100.191:8080/swagger-ui/index.html |
-| Video de exposición AV2 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQA3Q6SFnnKcSqA2dsvJWXjnAQuHNjS4v_lhtnn2gU11NFU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bbEqnL |
-| Video de exposición TB1 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQBGTMvD37YeR4EcZPbAdspUAWpLNOw2wADaFhpQJ_WRIh8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nvQ6ow |
-| Video de exposición TB2 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQDluUM3KibRRJeNfWaql1d3AaBCzYtiJvZxFvfzsPm2wLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=So3d9j |
+| Video de exposición AV2 | https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202516291_upc_edu_pe/IQA3Q6SFnnKcSqA2dsvJWXjnAQuHNjS4v_lhtnn2gU11NFU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bbEqnL |
+| Video de exposición TB1 | https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202516291_upc_edu_pe/IQBGTMvD37YeR4EcZPbAdspUAWpLNOw2wADaFhpQJ_WRIh8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nvQ6ow |
+| Video de exposición TB2 | https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202516291_upc_edu_pe/IQDluUM3KibRRJeNfWaql1d3AaBCzYtiJvZxFvfzsPm2wLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=So3d9j |
 | Video About-the-Product | https://youtu.be/6qorrOf7LjU |
 | Video About-the-Team | https://youtu.be/Z8x_SzgnmT8 |
