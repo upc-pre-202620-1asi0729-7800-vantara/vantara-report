@@ -92,7 +92,7 @@ Commits no fusionados registrados en la rama `develop` del repositorio del infor
 | Taza Curay, Eduardo Miguel | 17 |
 | Ayllon Pauccar, Juan David | 14 |
 
-<img src="assets/commits.png" width="100%" alt="commits">
+<img src="assets/img-commits-report.png" width="100%" alt="commits">
 
 # Contenido
 
@@ -3906,6 +3906,8 @@ El Sprint 4 se enfoca en consolidar la solución. El IoT se presenta como una in
 | :--- | :--- | :--- | :--- | :--- |
 | `vantara-platform` | `develop` | Sprint 4 release | `feat: add simulated IoT telemetry endpoints` | 24/11/2026 |
 | `vantara-webapp` | `develop` | Sprint 4 release | `feat: add IoT vitals view and telemetry reports` | 24/11/2026 |
+
+<p align="center"><img src="assets/sprint4/img-github-commits.png" alt="historial de commits del Sprint 4" width="75%"></p>
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
