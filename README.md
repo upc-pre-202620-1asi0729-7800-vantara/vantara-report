@@ -1862,6 +1862,60 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
     <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
   </tr>
 
+<tr>
+    <td><strong>US024</strong></td>
+    <td>Programar Cita Veterinaria</td>
+    <td>Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales.</td>
+    <td>
+      <strong>E01: Programación de cita</strong><br>
+      Dado que el ganadero necesita atención veterinaria.<br>
+      Cuando selecciona una fecha disponible y registra la información requerida.<br>
+      Entonces el sistema almacena la cita correctamente.
+      <p></p>
+      <strong>E02: Horario no disponible</strong><br>
+      Dado que el ganadero intenta programar una cita.<br>
+      Cuando selecciona un horario que no se encuentra disponible.<br>
+      Entonces el sistema solicita elegir otra fecha u horario.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>US025</strong></td>
+    <td>Consultar Citas Veterinarias</td>
+    <td>Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales.</td>
+    <td>
+      <strong>E01: Consulta de citas</strong><br>
+      Dado que existen citas veterinarias registradas.<br>
+      Cuando el ganadero accede al módulo de citas.<br>
+      Entonces el sistema muestra las atenciones programadas.
+      <p></p>
+      <strong>E02: Ausencia de citas</strong><br>
+      Dado que el ganadero no posee citas registradas.<br>
+      Cuando consulta el módulo correspondiente.<br>
+      Entonces el sistema informa que no existen citas programadas.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
+<tr>
+    <td><strong>US026</strong></td>
+    <td>Reprogramar Cita Veterinaria</td>
+    <td>Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada.</td>
+    <td>
+      <strong>E01: Reprogramación exitosa</strong><br>
+      Dado que existe una cita veterinaria programada.<br>
+      Cuando el ganadero selecciona una nueva fecha disponible.<br>
+      Entonces el sistema actualiza la cita correctamente.
+      <p></p>
+      <strong>E02: Nueva fecha no disponible</strong><br>
+      Dado que el ganadero intenta reprogramar una cita.<br>
+      Cuando selecciona un horario no disponible.<br>
+      Entonces el sistema mantiene la programación anterior y solicita seleccionar otra opción.
+    </td>
+    <td>EP004 (Gestión de Alimentación, Salud Animal e Integración IoT)</td>
+  </tr>
+
   <!-- ======================= EP005 ======================= -->
 
   <tr>
@@ -1873,7 +1927,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US024</strong></td>
+    <td><strong>US027</strong></td>
     <td>Generar Reporte Productivo</td>
     <td>Como ganadero, quiero generar reportes productivos para obtener información consolidada sobre el rendimiento de mi ganado.</td>
     <td>
@@ -1891,7 +1945,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US025</strong></td>
+    <td><strong>US028</strong></td>
     <td>Visualizar Reporte Productivo</td>
     <td>Como ganadero, quiero visualizar un reporte productivo generado para analizar el rendimiento y estado general de mi ganado.</td>
     <td>
@@ -1909,7 +1963,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US026</strong></td>
+    <td><strong>US029</strong></td>
     <td>Consulta de Historial Sanitario Completo</td>
     <td>Como ganadero, quiero consultar el historial sanitario detallado de mis animales para realizar seguimiento de vacunas, tratamientos anteriores y estado clínico de cada ejemplar.</td>
     <td>
@@ -1927,7 +1981,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US027</strong></td>
+    <td><strong>US030</strong></td>
     <td>Visualizar Estadísticas Sanitarias</td>
     <td>Como ganadero, quiero visualizar estadísticas sanitarias para analizar de manera consolidada la situación de salud de mi ganado.</td>
     <td>
@@ -1945,7 +1999,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US028</strong></td>
+    <td><strong>US031</strong></td>
     <td>Visualizar Alertas Sanitarias</td>
     <td>Como ganadero, quiero visualizar las alertas sanitarias generadas para identificar eventos importantes relacionados con la salud de mis animales.</td>
     <td>
@@ -2042,7 +2096,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US029</strong></td>
+    <td><strong>US032</strong></td>
     <td>Registrar Visita Técnica</td>
     <td>Como médico veterinario, quiero registrar los detalles de una visita técnica para mantener evidencia de las atenciones realizadas al ganado.</td>
     <td>
@@ -2060,7 +2114,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US030</strong></td>
+    <td><strong>US033</strong></td>
     <td>Registrar Diagnóstico Clínico</td>
     <td>Como médico veterinario, quiero registrar el diagnóstico clínico de un animal para documentar su condición médica después de una evaluación.</td>
     <td>
@@ -2078,7 +2132,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   </tr>
 
   <tr>
-    <td><strong>US031</strong></td>
+    <td><strong>US034</strong></td>
     <td>Prescribir Tratamiento Médico</td>
     <td>Como médico veterinario, quiero prescribir un tratamiento médico para registrar las indicaciones necesarias para la recuperación del animal.</td>
     <td>
@@ -2100,7 +2154,7 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
   
 
   <tr>
-    <td><strong>US032</strong></td>
+    <td><strong>US035</strong></td>
     <td>Registrar Vacuna Aplicada</td>
     <td>Como médico veterinario, quiero registrar una vacuna aplicada a un animal para mantener actualizado su historial preventivo.</td>
     <td>
@@ -2117,59 +2171,11 @@ Asimismo, se recomienda utilizar siempre los términos **médico veterinario**, 
     <td>EP007 (Atención Veterinaria Especializada)</td>
   </tr>
 
-  <tr>
-    <td><strong>US033</strong></td>
-    <td>Programar Cita Veterinaria</td>
-    <td>Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales.</td>
-    <td>
-      <strong>E01: Programación de cita</strong><br>
-      Dado que el ganadero necesita atención veterinaria.<br>
-      Cuando selecciona una fecha disponible y registra la información requerida.<br>
-      Entonces el sistema almacena la cita correctamente.
-      <p></p>
-      <strong>E02: Horario no disponible</strong><br>
-      Dado que el ganadero intenta programar una cita.<br>
-      Cuando selecciona un horario que no se encuentra disponible.<br>
-      Entonces el sistema solicita elegir otra fecha u horario.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada)</td>
-  </tr>
+  
 
-  <tr>
-    <td><strong>US034</strong></td>
-    <td>Consultar Citas Veterinarias</td>
-    <td>Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales.</td>
-    <td>
-      <strong>E01: Consulta de citas</strong><br>
-      Dado que existen citas veterinarias registradas.<br>
-      Cuando el ganadero accede al módulo de citas.<br>
-      Entonces el sistema muestra las atenciones programadas.
-      <p></p>
-      <strong>E02: Ausencia de citas</strong><br>
-      Dado que el ganadero no posee citas registradas.<br>
-      Cuando consulta el módulo correspondiente.<br>
-      Entonces el sistema informa que no existen citas programadas.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada)</td>
-  </tr>
+  
 
-  <tr>
-    <td><strong>US035</strong></td>
-    <td>Reprogramar Cita Veterinaria</td>
-    <td>Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada.</td>
-    <td>
-      <strong>E01: Reprogramación exitosa</strong><br>
-      Dado que existe una cita veterinaria programada.<br>
-      Cuando el ganadero selecciona una nueva fecha disponible.<br>
-      Entonces el sistema actualiza la cita correctamente.
-      <p></p>
-      <strong>E02: Nueva fecha no disponible</strong><br>
-      Dado que el ganadero intenta reprogramar una cita.<br>
-      Cuando selecciona un horario no disponible.<br>
-      Entonces el sistema mantiene la programación anterior y solicita seleccionar otra opción.
-    </td>
-    <td>EP007 (Atención Veterinaria Especializada)</td>
-  </tr>
+  
 
   
 
@@ -2464,8 +2470,8 @@ El actor es el **productor ganadero**, el segmento representado por la persona F
 | Impacto esperado | Deliverable | User Stories |
 | :--- | :--- | :--- |
 | Registrar de forma constante los datos e inventario del ganado en la plataforma web. | Sistema web de registro y administración del ganado. | US008 Registro de Ganado, US011 Actualización de Información del Ganado |
-| Consultar rápidamente el historial sanitario y las indicaciones médicas desde la web. | Módulo de búsqueda y consulta de historial sanitario con orden cronológico. | US019 Visualizar Estado Sanitario Actual, US026 Consulta de Historial Sanitario Completo |
-| Tomar decisiones informadas sobre la producción basadas en datos actualizados. | Dashboard web de analítica y reporte del rendimiento productivo. | US024 Generar Reporte Productivo, US025 Visualizar Reporte Productivo |
+| Consultar rápidamente el historial sanitario y las indicaciones médicas desde la web. | Módulo de búsqueda y consulta de historial sanitario con orden cronológico. | US019 Visualizar Estado Sanitario Actual, US029 Consulta de Historial Sanitario Completo |
+| Tomar decisiones informadas sobre la producción basadas en datos actualizados. | Dashboard web de analítica y reporte del rendimiento productivo. | US027 Generar Reporte Productivo, US028 Visualizar Reporte Productivo |
 
 #### Impact Map 1
 ![Impact Map 1](assets/Impact-Map-1.png)
@@ -2476,9 +2482,9 @@ El actor es el **médico veterinario especializado**, el segmento representado p
 
 | Impacto esperado | Deliverable | User Stories |
 | :--- | :--- | :--- |
-| Registrar diagnósticos clínicos de manera estructurada y accesible desde cualquier navegador. | Módulo web para el registro y consulta de visitas técnicas y diagnósticos clínicos. | US029 Registrar Visita Técnica, US030 Registrar Diagnóstico Clínico |
-| Prescribir tratamientos médicos y recetas digitales vinculadas directamente al expediente del animal. | Módulo de prescripción médica y control de tratamientos. | US031 Prescribir Tratamiento Médico |
-| Consultar el historial clínico completo y los antecedentes sanitarios del animal antes de aplicar un tratamiento. | Ficha clínica digital e historial médico del paciente. | US026 Consulta de Historial Sanitario Completo |
+| Registrar diagnósticos clínicos de manera estructurada y accesible desde cualquier navegador. | Módulo web para el registro y consulta de visitas técnicas y diagnósticos clínicos. | US032 Registrar Visita Técnica, US033 Registrar Diagnóstico Clínico |
+| Prescribir tratamientos médicos y recetas digitales vinculadas directamente al expediente del animal. | Módulo de prescripción médica y control de tratamientos. | US034 Prescribir Tratamiento Médico |
+| Consultar el historial clínico completo y los antecedentes sanitarios del animal antes de aplicar un tratamiento. | Ficha clínica digital e historial médico del paciente. | US029 Consulta de Historial Sanitario Completo |
 
 #### Impact Map 2
 ![Impact Map 2](assets/Impact-map-2.png)
@@ -2511,25 +2517,25 @@ Cada ítem del backlog está enfocado en generar valor para el usuario final y f
 | 16 | US021 | Consultar Próximas Vacunaciones | Como ganadero, quiero consultar las próximas vacunaciones de mis animales para anticiparme al cumplimiento del calendario sanitario. | 2 |
 | 17 | US022 | Detectar Riesgo Sanitario | Como ganadero, quiero que el sistema detecte condiciones de riesgo sanitario para identificar oportunamente posibles problemas de salud en mis animales. | 3 |
 | 18 | US023 | Detectar Vacunación Pendiente | Como ganadero, quiero que el sistema identifique vacunaciones pendientes para conocer cuándo un animal requiere una próxima dosis. | 2 |
-| 19 | US033 | Programar Cita Veterinaria | Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales. | 3 |
-| 20 | US034 | Consultar Citas Veterinarias | Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales. | 2 |
-| 21 | US035 | Reprogramar Cita Veterinaria | Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada. | 3 |
-| 22 | US029 | Registrar Visita Técnica | Como médico veterinario, quiero registrar los detalles de una visita técnica para mantener evidencia de las atenciones realizadas al ganado. | 3 |
-| 23 | US030 | Registrar Diagnóstico Clínico | Como médico veterinario, quiero registrar el diagnóstico clínico de un animal para documentar su condición médica después de una evaluación. | 3 |
-| 24 | US031 | Prescribir Tratamiento Médico | Como médico veterinario, quiero prescribir un tratamiento médico para registrar las indicaciones necesarias para la recuperación del animal. | 3 |
+| 19 | US024 | Programar Cita Veterinaria | Como ganadero, quiero programar una cita veterinaria para coordinar la atención médica de mis animales. | 3 |
+| 20 | US025 | Consultar Citas Veterinarias | Como ganadero, quiero consultar mis citas veterinarias para conocer las atenciones programadas para mis animales. | 2 |
+| 21 | US026 | Reprogramar Cita Veterinaria | Como ganadero, quiero reprogramar una cita veterinaria para modificar la fecha u hora de una atención previamente coordinada. | 3 |
+| 22 | US032 | Registrar Visita Técnica | Como médico veterinario, quiero registrar los detalles de una visita técnica para mantener evidencia de las atenciones realizadas al ganado. | 3 |
+| 23 | US033 | Registrar Diagnóstico Clínico | Como médico veterinario, quiero registrar el diagnóstico clínico de un animal para documentar su condición médica después de una evaluación. | 3 |
+| 24 | US034 | Prescribir Tratamiento Médico | Como médico veterinario, quiero prescribir un tratamiento médico para registrar las indicaciones necesarias para la recuperación del animal. | 3 |
 | 25 | US014 | Asignar Dispositivo IoT y Monitorear Signos Vitales | Como ganadero, quiero asignar una pulsera IoT a un bovino para medir su pulso y temperatura, monitorear sus constantes vitales en tiempo real y generar reportes por animal y rango de fechas. | 5 |
 | 26 | US015 | Gestionar Anomalías en Signos Vitales | Como ganadero, quiero que el sistema detecte anomalías en el pulso o la temperatura y genere una notificación, una cita veterinaria y un registro en el historial de salud. | 3 |
-| 27 | US032 | Registrar Vacuna Aplicada | Como médico veterinario, quiero registrar una vacuna aplicada a un animal para mantener actualizado su historial preventivo. | 3 |
+| 27 | US035 | Registrar Vacuna Aplicada | Como médico veterinario, quiero registrar una vacuna aplicada a un animal para mantener actualizado su historial preventivo. | 3 |
 | 28 | US036 | Registrar Preñez | Como ganadero, quiero registrar la preñez de un animal para mantener actualizado su estado reproductivo. | 3 |
 | 29 | US037 | Registrar Parto | Como ganadero, quiero registrar el parto de un animal para mantener actualizado su historial reproductivo. | 3 |
 | 30 | US038 | Registrar Secado | Como ganadero, quiero registrar el secado de un animal para mantener actualizado su seguimiento productivo y reproductivo. | 2 |
 | 31 | US039 | Registrar Destete | Como ganadero, quiero registrar el destete de un animal para mantener actualizado su seguimiento productivo. | 2 |
 | 32 | US040 | Consultar Historial Reproductivo | Como ganadero, quiero consultar el historial reproductivo de un animal para conocer los eventos registrados durante su ciclo reproductivo. | 3 |
-| 33 | US024 | Generar Reporte Productivo | Como ganadero, quiero generar reportes productivos para obtener información consolidada sobre el rendimiento de mi ganado. | 3 |
-| 34 | US025 | Visualizar Reporte Productivo | Como ganadero, quiero visualizar un reporte productivo generado para analizar el rendimiento y estado general de mi ganado. | 2 |
-| 35 | US026 | Consulta de Historial Sanitario Completo | Como ganadero, quiero consultar el historial sanitario detallado de mis animales para realizar seguimiento de vacunas, tratamientos anteriores y estado clínico de cada ejemplar. | 3 |
-| 36 | US027 | Visualizar Estadísticas Sanitarias | Como ganadero, quiero visualizar estadísticas sanitarias para analizar de manera consolidada la situación de salud de mi ganado. | 3 |
-| 37 | US028 | Visualizar Alertas Sanitarias | Como ganadero, quiero visualizar las alertas sanitarias generadas para identificar eventos importantes relacionados con la salud de mis animales. | 2 |
+| 33 | US027 | Generar Reporte Productivo | Como ganadero, quiero generar reportes productivos para obtener información consolidada sobre el rendimiento de mi ganado. | 3 |
+| 34 | US028 | Visualizar Reporte Productivo | Como ganadero, quiero visualizar un reporte productivo generado para analizar el rendimiento y estado general de mi ganado. | 2 |
+| 35 | US029 | Consulta de Historial Sanitario Completo | Como ganadero, quiero consultar el historial sanitario detallado de mis animales para realizar seguimiento de vacunas, tratamientos anteriores y estado clínico de cada ejemplar. | 3 |
+| 36 | US030 | Visualizar Estadísticas Sanitarias | Como ganadero, quiero visualizar estadísticas sanitarias para analizar de manera consolidada la situación de salud de mi ganado. | 3 |
+| 37 | US031 | Visualizar Alertas Sanitarias | Como ganadero, quiero visualizar las alertas sanitarias generadas para identificar eventos importantes relacionados con la salud de mis animales. | 2 |
 | 38 | US041 | Contratar Plan de Suscripción | Como ganadero, quiero contratar un plan de suscripción para acceder a las funcionalidades de Hatarium según las necesidades de mi hato. | 3 |
 | 39 | US042 | Consultar Historial de Pagos | Como ganadero, quiero consultar el historial de mis pagos y comprobantes para llevar el control de los gastos de mi suscripción. | 2 |
 | 40 | US043 | Gestionar Perfil de Usuario | Como usuario, quiero consultar y actualizar mis datos personales y preferencias para mantener mi información de contacto vigente. | 3 |
@@ -3426,7 +3432,7 @@ Se utilizó **GitHub** como repositorio centralizado bajo la organización del e
 
 | Integrante | Rol / Bounded Contexts Asignados | Responsabilidades Principales en Sprint 2 |
 | :--- | :--- | :--- |
-| **Meza Tataje, David** | Team Lead / Bounded Context Leader | Liderazgo del Bounded Context de **Veterinary and Health** y co-liderazgo de **Reports and Analytics**. Desarrollo de las vistas de citas médicas con filtros por origen (*RANCHER_REQUEST* y *TECHNICAL_VISIT*), ficha de detalle de cita, registro de diagnóstico clínico (US030), prescripción de tratamiento (US031) y carnet de vacunas. |
+| **Meza Tataje, David** | Team Lead / Bounded Context Leader | Liderazgo del Bounded Context de **Veterinary and Health** y co-liderazgo de **Reports and Analytics**. Desarrollo de las vistas de citas médicas con filtros por origen (*RANCHER_REQUEST* y *TECHNICAL_VISIT*), ficha de detalle de cita, registro de diagnóstico clínico (US033), prescripción de tratamiento (US034) y carnet de vacunas. |
 | **Linares Rodríguez, Franco Orlando** | Frontend Developer / Bounded Context Leader | Liderazgo del Bounded Context de **Livestock Management** y co-liderazgo de **Reports and Analytics**. Desarrollo del CRUD de bovinos (alta, edición, estado de salud), gestión de lotes/corrales y consolidación de reportes de rendimiento ganadero. |
 | **Ayllon Pauccar, Juan David** | UX/UI Lead / Bounded Context Leader | Liderazgo del Bounded Context de **Payments** y co-liderazgo de **Reproductive Management**. Desarrollo del flujo de suscripciones, historial de pagos, pasarela simulada y registro de gestaciones/partos. |
 | **Asmat Alminco, Martin** | DevOps / Bounded Context Leader | Liderazgo del Bounded Context de **IAM (Identity & Access Management)** y co-liderazgo de **Reproductive Management**. Desarrollo de inicio de sesión, registro de usuarios, guardias de autenticación JWT y seguimiento reproductivo del ganado. |
@@ -3442,16 +3448,16 @@ Se utilizó **GitHub** como repositorio centralizado bajo la organización del e
 | **US005 / CC09** | IAM | Registro de nuevos usuarios y selección de rol (*RANCHER* / *VETERINARIAN*). | 4 | Asmat Alminco, Martin | Done |
 | **US008, US009, US010 / CC10** | Livestock | Vista de catálogo y registro individual de bovinos (arete, raza, peso, lote). | 5 | Linares Rodríguez, Franco Orlando | Done |
 | **US012, US013 / CC11** | Livestock | Módulo de gestión y transferencia de bovinos entre Lotes / Corrales. | 4 | Linares Rodríguez, Franco Orlando | Done |
-| **US034 / CC12** | Veterinary & Health | Dashboard de citas veterinarias con filtrado por origen (*Ganadero* vs *Visita Técnica*). | 6 | Meza Tataje, David | Done |
-| **US029, US033 / CC13** | Veterinary & Health | Formulario dedicado para agendar nuevas Citas / Visitas Técnicas de campo. | 4 | Meza Tataje, David | Done |
-| **US030 / CC14** | Veterinary & Health | Vista interactiva de Registro de Diagnóstico Clínico y nivel de gravedad. | 5 | Meza Tataje, David | Done |
-| **US031 / CC15** | Veterinary & Health | Vista de Prescripción de Tratamiento Médico y dosificación de fármacos. | 4 | Meza Tataje, David | Done |
-| **US032 / CC16** | Veterinary & Health | Formulario y carnet de Registro de Vacunas Aplicadas (*External Data DTO*). | 4 | Meza Tataje, David | Done |
+| **US025 / CC12** | Veterinary & Health | Dashboard de citas veterinarias con filtrado por origen (*Ganadero* vs *Visita Técnica*). | 6 | Meza Tataje, David | Done |
+| **US032, US024 / CC13** | Veterinary & Health | Formulario dedicado para agendar nuevas Citas / Visitas Técnicas de campo. | 4 | Meza Tataje, David | Done |
+| **US033 / CC14** | Veterinary & Health | Vista interactiva de Registro de Diagnóstico Clínico y nivel de gravedad. | 5 | Meza Tataje, David | Done |
+| **US034 / CC15** | Veterinary & Health | Vista de Prescripción de Tratamiento Médico y dosificación de fármacos. | 4 | Meza Tataje, David | Done |
+| **US035 / CC16** | Veterinary & Health | Formulario y carnet de Registro de Vacunas Aplicadas (*External Data DTO*). | 4 | Meza Tataje, David | Done |
 | **US036, US037, US038 / CC17** | Reproductive | Módulo de monitoreo de gestaciones, fechas probables de parto y secado. | 5 | Ayllon Pauccar, Juan David / Asmat Alminco, M. | Done |
 | **US041, US042 / CC18** | Payments | Pantalla de planes de suscripción SaaS, historial de pagos y facturación. | 4 | Ayllon Pauccar, Juan David | Done |
-| **US028 / CC19** | Notifications | Centro de alertas sanitarias en tiempo real y recordatorios de vacunas/citas. | 4 | Taza Curay, Eduardo Miguel | Done |
+| **US031 / CC19** | Notifications | Centro de alertas sanitarias en tiempo real y recordatorios de vacunas/citas. | 4 | Taza Curay, Eduardo Miguel | Done |
 | **US043 / CC20** | Profile | Gestor de perfil de usuario, datos personales y preferencias de cuenta. | 3 | Taza Curay, Eduardo Miguel | Done |
-| **US024, US025, US027 / CC21** | Reports & Analytics | Dashboard consolidado con reportes productivos, sanitarios y exportación PDF. | 6 | Linares Rodríguez, Franco / Meza Tataje, David | Done |
+| **US027, US028, US030 / CC21** | Reports & Analytics | Dashboard consolidado con reportes productivos, sanitarios y exportación PDF. | 6 | Linares Rodríguez, Franco / Meza Tataje, David | Done |
 
 ---
 
@@ -3483,7 +3489,7 @@ Se implementaron y ejecutaron satisfactoriamente las vistas y los flujos interac
   <p align="center"><img src="assets/imagenes-caratula/livestock-view.png" alt="Catálogo de ganado y lotes" width="75%"></p>
 
 * **Veterinary and Health (Meza Tataje, David):**
-  El flujo contempla cinco vistas conectadas: (1) tablero de citas solicitadas por los ganaderos, con indicadores, búsqueda, filtros e historial; (2) formulario para registrar una solicitud de cita veterinaria; (3) detalle de la cita y del bovino atendido; (4) registro de síntomas, causas probables y gravedad del diagnóstico (US030); y (5) prescripción de tratamientos (US031) y registro de vacunas. La captura muestra el tablero de citas y su seguimiento.
+  El flujo contempla cinco vistas conectadas: (1) tablero de citas solicitadas por los ganaderos, con indicadores, búsqueda, filtros e historial; (2) formulario para registrar una solicitud de cita veterinaria; (3) detalle de la cita y del bovino atendido; (4) registro de síntomas, causas probables y gravedad del diagnóstico (US033); y (5) prescripción de tratamientos (US034) y registro de vacunas. La captura muestra el tablero de citas y su seguimiento.
 
   <p align="center"><img src="assets/imagenes-caratula/apoinmets-view.png" alt="Tablero de citas solicitadas por ganaderos" width="75%"></p>
 
@@ -3613,14 +3619,14 @@ Siguiendo la recomendación de priorización de la evaluación TB1, el Sprint Ba
 | **TS003** *(US005)* | IAM *(Crítico)* | Endpoint `POST /api/v1/authentication/sign-up` con encriptación BCrypt y guardias de autorización por rol en rutas protegidas. | 4 | Asmat Alminco, Martin | Implementado y Verificado (**Done**) |
 | **TS004** *(US006)* | IAM *(Crítico)* | Configuración de Spring Security, filtro JWT y endpoint `POST /api/v1/authentication/sign-in` con emisión de rol (`RANCHER` / `VETERINARIAN`). | 6 | Asmat Alminco, Martin | Implementado y Verificado (**Done**) |
 | **TS005, TS006, TS007** *(US008–US013)* | Livestock *(Crítico)* | Endpoints REST CRUD (`/api/v1/animals`, `/api/v1/lots`) con validación de arete único por ganadero y persistencia en BD relacional. | 6 | Linares Rodríguez, Franco Orlando | Implementado y Verificado (**Done**) |
-| **TS005** *(US029, US033–US035)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/appointments`) soportando origen `RANCHER_REQUEST` y `TECHNICAL_VISIT`, vinculados a `animalId` existente. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
-| **TS006** *(US030, US031)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/medical-records`, `/api/v1/treatments`) con validación de rol `VETERINARIAN` y actualización de estado de cita. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
-| **TS007** *(US032, US026)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/vaccines`) con validación anti-duplicados, trazabilidad de profesional y consulta de historial por el ganadero. | 5 | Meza Tataje, David | Implementado y Verificado (**Done**) |
-| **TS011** *(US028)* | Notifications *(Crítico)* | Endpoints REST (`/api/v1/notifications`) para alertas sanitarias pendientes y cierre automático al completarse la cita/vacuna. | 5 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
+| **TS005** *(US032, US024–US026)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/appointments`) soportando origen `RANCHER_REQUEST` y `TECHNICAL_VISIT`, vinculados a `animalId` existente. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
+| **TS006** *(US033, US034)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/medical-records`, `/api/v1/treatments`) con validación de rol `VETERINARIAN` y actualización de estado de cita. | 6 | Meza Tataje, David | Implementado y Verificado (**Done**) |
+| **TS007** *(US035, US029)* | Veterinary & Health *(Crítico)* | Endpoints REST (`/api/v1/vaccines`) con validación anti-duplicados, trazabilidad de profesional y consulta de historial por el ganadero. | 5 | Meza Tataje, David | Implementado y Verificado (**Done**) |
+| **TS011** *(US031)* | Notifications *(Crítico)* | Endpoints REST (`/api/v1/notifications`) para alertas sanitarias pendientes y cierre automático al completarse la cita/vacuna. | 5 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
 | **TS015** *(US043)* | Profile | Endpoints REST (`/api/v1/profiles`) para actualización de datos de contacto y preferencias del productor/veterinario. | 3 | Taza Curay, Eduardo Miguel | Implementado y Verificado (**Done**) |
 | **TS012, TS013** *(US036–US040)* | Reproductive *(Complementario)* | Endpoints REST (`/api/v1/reproductive-records`) para seguimiento gestacional y fechas estimadas de parto. | 4 | Ayllon Pauccar, Juan / Asmat Alminco, Martin | Implementado (**Done** – Flujo base) |
 | **TS014** *(US041, US042)* | Payments *(Complementario)* | Endpoints REST (`/api/v1/subscriptions`, `/api/v1/payments`) para registro de planes SaaS e historial de comprobantes. | 4 | Ayllon Pauccar, Juan David | Implementado (**Done** – Flujo base) |
-| **TS010** *(US024, US025, US027)* | Reports *(Complementario)* | Endpoint `GET /api/v1/reports/summary` con conteos reales desde BD (exportación avanzada PDF/Excel queda como mejora futura). | 3 | Linares Rodríguez, Franco / Meza Tataje, David | Implementado (**Done** – KPIs reales) |
+| **TS010** *(US027, US028, US030)* | Reports *(Complementario)* | Endpoint `GET /api/v1/reports/summary` con conteos reales desde BD (exportación avanzada PDF/Excel queda como mejora futura). | 3 | Linares Rodríguez, Franco / Meza Tataje, David | Implementado (**Done** – KPIs reales) |
 
 
 ---
@@ -3663,14 +3669,14 @@ En cumplimiento de la **Demostración Mínima Exigible** establecida en la revis
 | Escenario / Story ID | Tipo de Prueba | Criterio Verificado en Backend + Frontend | Resultado HTTP / UI | Estado |
 | :--- | :--- | :--- | :--- | :---: |
 | **Escenario A.1** *(TS005 / US008)* | Flujo Normal E2E | El productor (`RANCHER`) registra un bovino con arete único en la base de datos relacional asociado a su hato. | `201 Created` + visible en catálogo | Done |
-| **Escenario A.2** *(TS005 / US033)* | Flujo Normal E2E | Se programa una cita / vacunación preventiva vinculada al identificador del bovino y al veterinario asignado. | `201 Created` + cita en estado `scheduled` | Done |
-| **Escenario A.3** *(TS006, TS007 / US030, US031, US032)* | Flujo Normal E2E | El veterinario autorizado (`VETERINARIAN`) inicia sesión, registra el diagnóstico clínico, prescribe tratamiento y registra la vacuna aplicada. | `201 Created` + cita pasa a `completed` | Done |
-| **Escenario A.4** *(TS007 / US026)* | Flujo Normal E2E | El productor consulta el perfil de su animal y visualiza la nueva entrada en el historial sanitario con fecha, dosis y responsable veterinario. | `200 OK` + historial sincronizado | Done |
+| **Escenario A.2** *(TS005 / US024)* | Flujo Normal E2E | Se programa una cita / vacunación preventiva vinculada al identificador del bovino y al veterinario asignado. | `201 Created` + cita en estado `scheduled` | Done |
+| **Escenario A.3** *(TS006, TS007 / US033, US034, US035)* | Flujo Normal E2E | El veterinario autorizado (`VETERINARIAN`) inicia sesión, registra el diagnóstico clínico, prescribe tratamiento y registra la vacuna aplicada. | `201 Created` + cita pasa a `completed` | Done |
+| **Escenario A.4** *(TS007 / US029)* | Flujo Normal E2E | El productor consulta el perfil de su animal y visualiza la nueva entrada en el historial sanitario con fecha, dosis y responsable veterinario. | `200 OK` + historial sincronizado | Done |
 | **Escenario B.1** *(TS005 / US008)* | Validación de Negocio | Intentar registrar un bovino con un número de arete ya existente dentro del mismo hato o con campos obligatorios vacíos. | `400 Bad Request` + mensaje descriptivo | Done |
-| **Escenario B.2** *(TS007 / US032)* | Validación de Negocio | Intentar registrar una vacuna sobre un `animalId` inexistente o duplicar la misma dosis en la misma fecha. | `404 Not Found` / `409 Conflict` | Done |
+| **Escenario B.2** *(TS007 / US035)* | Validación de Negocio | Intentar registrar una vacuna sobre un `animalId` inexistente o duplicar la misma dosis en la misma fecha. | `404 Not Found` / `409 Conflict` | Done |
 | **Escenario B.3** *(TS004 / US006)* | Seguridad y Permisos | Intentar registrar un diagnóstico clínico o vacuna autenticándose con rol `RANCHER` o sin token JWT. | `401 Unauthorized` / `403 Forbidden` | Done |
-| **Escenario C.1** *(TS011 / US028)* | Estado de Alertas | Al programar un control sanitario próximo, el sistema genera una notificación pendiente vinculada al animal. | `201 Created` + alerta `PENDING` | Done |
-| **Escenario C.2** *(TS011 / US028)* | Estado de Alertas | Una vez que el veterinario completa la atención o aplica la vacuna, la notificación deja de mostrarse como pendiente y pasa a `COMPLETED`. | `200 OK` + alerta actualizada | Done |
+| **Escenario C.1** *(TS011 / US031)* | Estado de Alertas | Al programar un control sanitario próximo, el sistema genera una notificación pendiente vinculada al animal. | `201 Created` + alerta `PENDING` | Done |
+| **Escenario C.2** *(TS011 / US031)* | Estado de Alertas | Una vez que el veterinario completa la atención o aplica la vacuna, la notificación deja de mostrarse como pendiente y pasa a `COMPLETED`. | `200 OK` + alerta actualizada | Done |
 
 **Evidencia de las pruebas sobre Swagger UI (OpenAPI 3), ejecutadas con autenticación Bearer JWT:**
 
