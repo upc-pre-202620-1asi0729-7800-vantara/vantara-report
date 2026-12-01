@@ -3952,7 +3952,7 @@ Swagger: `http://77.113.110.44:8080/swagger-ui/index.html`
 * **Frontend:** Azure Static Web Apps — `https://polite-glacier-00ccb7310.3.azurestaticapps.net/`
 * **Backend:** AWS EC2 + MySQL — `http://77.113.110.44:8080`
 
-<p align="center"><img src="assets/sprint4/img-deploy-final.png" alt="despliegue final de Hatarium" width="75%"></p>
+<p align="center"><img src="assets/sprint4/deploy-backend-final.png" alt="despliegue final de Hatarium" width="75%"></p>
 
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
