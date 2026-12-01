@@ -4347,8 +4347,8 @@ En este video hemos explicado las actividades realizadas y cómo hemos trabajado
 | Landing Page desplegada | https://upc-pre-202620-1asi0729-7800-vantara.github.io/vantara-website/ |
 | Frontend desplegado | https://polite-glacier-00ccb7310.3.azurestaticapps.net/ |
 | Backend desplegado (Swagger UI) | http://13.184.100.191:8080/swagger-ui/index.html |
-| Video de exposición AV2 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQBkK0R63amqRoSzRlCiBVJkAZ_VCh6ik0T0QcTQLni6vGE?e=4CAM35 |
-| Video de exposición TB1 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQACcxXUrwkJS5HT2BCiJKvsATctsQNy3EDa2LcNhqB8akE?e=vyKukt |
-| Video de exposición TB2 | *(pendiente de enlazar)* |
+| Video de exposición AV2 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQA3Q6SFnnKcSqA2dsvJWXjnAQuHNjS4v_lhtnn2gU11NFU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bbEqnL |
+| Video de exposición TB1 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQBGTMvD37YeR4EcZPbAdspUAWpLNOw2wADaFhpQJ_WRIh8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nvQ6ow |
+| Video de exposición TB2 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202516291_upc_edu_pe/IQDluUM3KibRRJeNfWaql1d3AaBCzYtiJvZxFvfzsPm2wLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=So3d9j |
 | Video About-the-Product | https://youtu.be/6qorrOf7LjU |
 | Video About-the-Team | https://youtu.be/Z8x_SzgnmT8 |
